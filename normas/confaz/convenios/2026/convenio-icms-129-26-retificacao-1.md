@@ -12,7 +12,7 @@ CONSELHO NACIONAL DE POLÍTICA FAZENDÁRIA – CONFAZ
 
 RETIFICAÇÃO
 
-Publicado no DOU de 30.11.2026
+Publicada no DOU de 30.11.2026
 
 Na cláusula segunda do Convênio ICMS nº 129, de 27 de outubro de 2026, publicado no Diário Oficial da União de 29 de outubro de 2026, Seção 1, páginas 24 e 25:
 
