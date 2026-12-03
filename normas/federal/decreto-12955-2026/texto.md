@@ -146,7 +146,9 @@ IV - demais fornecimentos não onerosos ou a valor inferior ao de mercado de ben
 
 § 1º Considera-se:
 
-I - brinde - o bem ou serviço fornecido gratuitamente a consumidor final que não constitui objeto das atividades do fornecedor; e
+~~I - brinde - o bem ou serviço fornecido gratuitamente a consumidor final que não constitui objeto das atividades do fornecedor; e~~
+
+I - brinde - o bem ou serviço que, não constituindo objeto das atividades do fornecedor, é fornecido gratuitamente a consumidor final, com finalidade promocional ou publicitária ou de outra estratégia comercial; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - bonificação - o fornecimento a maior de bem ou serviço objeto da atividade do contribuinte em substituição a desconto no valor da operação.
 
@@ -154,7 +156,7 @@ II - bonificação - o fornecimento a maior de bem ou serviço objeto da ativida
 
 I - não se aplica às bonificações que constem do respectivo documento fiscal e que não dependam de evento posterior; e
 
-II - aplica-se ao bem dado em bonificação sujeito alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.
+II - aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.
 
 § 3º Para fins do disposto neste Regulamento, considera-se que as partes são relacionadas quando no mínimo uma delas estiver sujeita à influência, exercida direta ou indiretamente por outra parte, que possa levar ao estabelecimento de termos e de condições em suas transações que divirjam daqueles que seriam estabelecidos entre partes não relacionadas em transações comparáveis.
 
@@ -238,9 +240,11 @@ II - ao Fundo de Arrendamento Residencial – FAR, de que trata a Lei nº 10.188
 
 I - no caso de bem material, seja fornecido em quantidade necessária para dar conhecimento de sua natureza e qualidade; e
 
-II - no caso de serviço e de bem imaterial, seja fornecido em período pré-determinado necessário para dar conhecimento de sua natureza e qualidade pelo prazo máximo trinta e um dias corridos.
+II - no caso de serviço e de bem imaterial, seja fornecido em período predeterminado necessário para dar conhecimento de sua natureza e qualidade pelo prazo máximo de trinta e um dias corridos.
 
 § 5º Na hipótese de amostra grátis de medicamentos, além dos requisitos de que trata o § 4º, deverá ser observada a legislação específica expedida pela respectiva agência reguladora.
+
+§ 6º Na hipótese do inciso I do § 2º, o destaque da CBS no documento fiscal de doação não descaracteriza a condição de consumidor final do doador e não gera crédito na apuração do donatário. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 7º Na hipótese de fornecimento de diferentes bens e de serviços em uma mesma operação, será obrigatória a especificação de cada fornecimento e de seu respectivo valor, exceto se: (Art. 7º da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -350,11 +354,33 @@ I - na data de pagamento de cada parcela:
 
 a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:
 
-\1. a base de cálculo corresponderá ao valor de cada parcela paga; e
+~~1. a base de cálculo corresponderá ao valor de cada parcela paga; e~~
+
+\1. a base de cálculo corresponderá ao valor de cada parcela paga, observado o disposto no § 5º-A; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 \2. as alíquotas serão aquelas vigentes e aplicáveis à operação na data da emissão do documento fiscal que corresponda ao pagamento ou na data do pagamento, o que ocorrer primeiro; e
 
 b) as antecipações de que trata a alínea “a” constarão como débitos na apuração; e
+
+§ 5º-A. Para fins do disposto no inciso I, alínea “a”, item 1, do § 5º: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - em relação aos montantes dos tributos de que trata o art. 13, § 2º, incisos I, II, V e VI, cuja incidência não ocorra no momento do pagamento antecipado, a exclusão a que se refere o inciso I deste parágrafo poderá ser efetuada com base em valores estimados. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º-B. Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º-C. Fica dispensada a emissão do documento fiscal relativo à parcela do débito do pagamento antecipado, observado o seguinte: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - os fornecimentos correspondentes ocorram dentro do prazo de cinco dias, contado da data do pagamento; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - sejam emitidos os documentos fiscais relativos aos fornecimentos de que trata o inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - o débito será lançado apenas no período de apuração em que ocorrerem os fornecimentos de que trata o inciso I. (Art. 10, § 7º, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º-D. Caso um ou mais fornecimentos a que se refere o pagamento antecipado não ocorram dentro do prazo previsto no inciso I do § 5º-C, deverá ser emitido o documento fiscal relativo à parte do pagamento correspondente a esses fornecimentos, hipótese em que a antecipação de que trata o inciso I, alínea “a”, do § 5º, constará como débito no período de apuração do respectivo pagamento. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º-E. Fica autorizada a emissão do documento fiscal relativo ao pagamento antecipado antes da ocorrência do pagamento. (Incluído pelo Decreto nº 13.194, de 2026)
 
 II - na data do fornecimento:
 
@@ -372,9 +398,19 @@ c) caso os valores das antecipações sejam superiores aos definitivos, será ob
 
 § 7º A extinção dos débitos de que trata o § 5º permitirá ao adquirente a apropriação de crédito nos termos dos art. 47 a art. 64.
 
-§ 8º Quando informada, em documento fiscal, a data de previsão de entrega ou de disponibilização, considera-se seu fornecimento nessa data, salvo comprovação em contrário.
+~~§ 8º Quando informada, em documento fiscal, a data de previsão de entrega ou de disponibilização, considera-se seu fornecimento nessa data, salvo comprovação em contrário.~~
 
-§ 9º Na falta da informação da data de previsão de entrega ou de disponibilização, considera-se seu fornecimento na data de emissão do documento fiscal.
+§ 8º A data de previsão de entrega ou de disponibilização informada em documento fiscal será considerada como a do fornecimento do bem material, salvo comprovação em contrário. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 9º Na falta da informação da data de previsão de entrega ou de disponibilização, considera-se seu fornecimento na data de emissão do documento fiscal.~~
+
+§ 9º Na falta da informação da data de previsão de entrega ou de disponibilização, considera-se ocorrido o fornecimento do bem material, salvo prova em contrário, na data de sua saída do estabelecimento ou, na ausência dessa, na data de emissão do respectivo documento fiscal. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+§ 10. A data de previsão de entrega ou de disponibilização de que trata o § 8º: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - deve limitar-se ao período de até noventa dias, contado da data de emissão do documento fiscal; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - poderá ser prorrogada, desde que a prorrogação ocorra até a data prevista antes da alteração, observado o período máximo de que trata o inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção IV — Do local da operação
 
@@ -612,7 +648,7 @@ I - a consumidores participantes do Sistema de Compensação de Energia Elétric
 
 II - à compensação de energia elétrica produzida por microgeração e minigeração, cuja potência instalada seja, respectivamente, menor ou igual a 75 kW e superior a 75 kW e menor ou igual a 1 MW.
 
-§ 2º A exclusão de que trata o caput deste não se aplica:
+§ 2º A exclusão de que trata o caput não se aplica:
 
 I - aos valores relativos:
 
@@ -800,6 +836,8 @@ II - para contribuinte não sujeito ao regime regular da CBS.
 
 § 2º No serviço de transmissão de energia elétrica e de conexão aos sistemas de transmissão, considera-se ocorrido o fornecimento no momento definido nos termos do art. 11, § 3º.
 
+§ 3º Nas etapas precedentes aos fornecimentos a que se referem os incisos I e II do § 1º, serão mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário neste Regulamento. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 23. Sem prejuízo das demais hipóteses previstas na Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional, e na legislação civil, são solidariamente responsáveis pelo pagamento da CBS: (Art. 24 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 I - a pessoa ou entidade sem personalidade jurídica que, a qualquer título, adquire, importa, recebe, dá entrada ou saída ou mantém em depósito bem, ou toma serviço, não acobertado por documento fiscal idôneo;
@@ -874,7 +912,7 @@ IV - o transportador autônomo de carga de que trata o inciso VII do caput;
 
 § 2º A opção pelo regime regular da CBS em relação às entidades e às pessoas físicas referidas nos incisos I e II do § 1º observará o seguinte:
 
-I - seus efeitos dar-se-ão a partir da data da opção, ressalvado o disposto no art. 241, § 1º;
+I - seus efeitos dar-se-ão a partir da data da opção;
 
 II - na hipótese de início de atividade, a opção será simultânea à solicitação de registro no cadastro com identificação única de que trata o Capítulo I do Título II deste Livro e a opção produzirá efeitos a partir da data do registro;
 
@@ -938,7 +976,9 @@ b) estejam sujeitos à tributação aplicável às pessoas jurídicas, nos termo
 
 II - os Fundos de Investimento em Direitos Creditórios – FIDC e os demais fundos de investimentos que liquidem antecipadamente recebíveis, não caracterizados como entidade de investimento, nos termos previstos no art. 287, § 5º, ou no art. 314, § 7º.
 
-§ 10. Os FII e os Fiagro de que trata o § 7º, incisos I e II, poderão optar a qualquer momento, de forma irretratável, pelo regime regular da CBS.
+~~§ 10. Os FII e os Fiagro de que trata o § 7º, incisos I e II, poderão optar a qualquer momento, de forma irretratável, pelo regime regular da CBS.~~
+
+§ 10. Os FII e os Fiagro de que tratam os incisos I e II do § 7º poderão optar a qualquer momento, de forma irretratável, pelo regime regular da CBS nos termos estabelecidos em ato conjunto da RFB e do CGIBS. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 11. Caso venha a ser permitida, conforme regulamentação a ser expedida pelos órgãos governamentais que compõem o Sistema Financeiro Nacional, a realização de novas operações com bens ou com serviços sujeitas à incidência da CBS por fundo de investimento, esse fundo será considerado contribuinte no regime regular.
 
@@ -947,6 +987,8 @@ II - os Fundos de Investimento em Direitos Creditórios – FIDC e os demais fun
 § 13. Na hipótese em que os fundos de investimento sejam contribuintes da CBS no regime regular, quando o cotista estiver sujeito à tributação pelo regime específico de serviços financeiros, nos termos do Capítulo II do Título VI deste Livro, a parcela dos rendimentos percebidos pelo cotista correspondente às operações tributadas no fundo não integrará a base de cálculo do regime específico de serviços financeiros.
 
 § 14. Para fins de enquadramento como nanoempreendedor nos termos do inciso IV do caput, será considerada como receita bruta da pessoa física prestadora de serviço de transporte privado individual de passageiros ou de entrega de bens, inclusive na hipótese em que houver intermediação por plataformas digitais, 25% (vinte e cinco por cento) do valor bruto mensal recebido pela pessoa física.
+
+§ 15. Nos casos em que o regulamento do fundo de investimento previr diferentes classes de cotas, com direitos e obrigações distintos e patrimônio segregado para cada classe, nos termos do art. 1.368-D, caput, inciso III, da Lei nº 10.406, de 10 de janeiro de 2002 – Código Civil, e observada a regulamentação da Comissão de Valores Mobiliários, cada classe de cotas será considerada um fundo de investimento para fins de aplicação das regras de tributação previstas na legislação. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção VIII — Das modalidades de extinção dos débitos
 
@@ -966,7 +1008,9 @@ V - pagamento por aquele a quem a Lei Complementar nº 214, de 16 de janeiro de 
 
 § 1º A extinção de débitos de que trata o caput:
 
-I - nas hipóteses dos incisos I e II do caput, será imputada aos valores dos débitos não extintos da CBS incidente sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, com base no momento de autorização;
+~~I - nas hipóteses dos incisos I e II do caput, será imputada aos valores dos débitos não extintos da CBS incidente sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, com base no momento de autorização;~~
+
+I - nas hipóteses dos incisos I e II do caput, será imputada aos valores dos débitos não extintos da CBS incidente sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, com base no momento da recepção dos documentos fiscais pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS, segundo o horário de Brasília; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - nas hipóteses dos incisos III e IV do caput, será vinculada à respectiva operação; e
 
@@ -976,17 +1020,29 @@ a) será vinculada à operação específica a que se refere; ou
 
 b) caso não se refira a uma operação específica, será imputada aos débitos do responsável tributário na forma do inciso I deste parágrafo;
 
+§ 1º-A. Na hipótese do art. 312-B, a extinção dos débitos de que trata o caput deste artigo será vinculada à respectiva operação. (Incluído pelo Decreto nº 13.194, de 2026)
+
 § 2º Para efeitos da ordem cronológica a que se refere o inciso I do § 1º, observar-se-á o seguinte:
 
 I - quando se tratar de extinção parcial dos débitos gerados por um mesmo documento fiscal, os débitos que geram créditos para o adquirente serão extintos em primeiro lugar;
 
 II - a ordenação será realizada em períodos de até quarenta e oito horas, salvo motivo de força maior;
 
-III - a ordenação será realizada com base no momento de autorização, pelo ente federativo autorizador, nos termos do art. 131, segundo o horário de Brasília, dos documentos fiscais recebidos, até o período de ordenação corrente, pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS; e
+~~III - a ordenação será realizada com base no momento de autorização, pelo ente federativo autorizador, nos termos do art. 131, segundo o horário de Brasília, dos documentos fiscais recebidos, até o período de ordenação corrente, pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS; e~~
+
+III - a ordenação será realizada com base no momento da recepção dos documentos fiscais pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS, segundo o horário de Brasília; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 IV - o documento fiscal cujo débito já tenha sido extinto não será incluído em ordenação posterior.
 
+V - no mesmo período de apuração, os débitos que tenham data de vencimento anterior serão extintos antes daqueles sujeitos à data de vencimento posterior, observada, entre os débitos sujeitos à mesma data de vencimento, a ordem cronológica de que trata o inciso I do § 1º. (Incluído pelo Decreto nº 13.194, de 2026)
+
 § 3º Ato conjunto da RFB e do CGIBS poderá dispor sobre a definição do momento de referência para aplicação da ordem cronológica, na hipótese de o disposto neste artigo não ser aplicável à modalidade do documento fiscal.
+
+§ 4º Na extinção parcial de débito vencido da CBS, observar-se-á o seguinte: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - os valores extintos serão imputados de forma proporcional entre o principal e os acréscimos legais cabíveis, nos termos do art. 27, § 2º; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - na hipótese dos incisos III e IV do caput deste artigo, o crédito apropriado pelo adquirente corresponderá ao valor integral do recolhimento efetuado, nos termos dos art. 28 a art. 35 e do art. 36, independentemente da proporcionalidade de que trata o inciso I deste parágrafo. (Incluído pelo Decreto nº 13.194, de 2026)
 
 ##### Subseção II — Do pagamento pelo contribuinte
 
@@ -1248,7 +1304,9 @@ Art. 39. O contribuinte da CBS que apurar saldo a recuperar, na forma do art. 44
 
 § 1º Formalizado o pedido de ressarcimento, o valor solicitado não será utilizado para compensação dos débitos de que trata o art. 53, até que seja concluída a sua apreciação.
 
-§ 2º O pedido de ressarcimento poderá ser cancelado, hipótese em que o valor remanescente do saldo a recuperar poderá, quando cabível, ser utilizado para compensação nos termos do art. 53.
+~~§ 2º O pedido de ressarcimento poderá ser cancelado, hipótese em que o valor remanescente do saldo a recuperar poderá, quando cabível, ser utilizado para compensação nos termos do art. 53.~~
+
+§ 2º O pedido de ressarcimento poderá ser cancelado, hipótese em que o valor nominal remanescente do saldo a recuperar poderá, quando cabível, ser utilizado para compensação nos termos do art. 53. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 3º Não serão objeto de ressarcimento os valores já utilizados para compensação de débitos.
 
@@ -1334,7 +1392,9 @@ Art. 41. O regime regular da CBS compreende todas as regras de incidência e de 
 
 § 4º A opção a que se refere o § 3º será exercida nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006.
 
-§ 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular da CBS, caso tenha recebido ressarcimento de créditos desse tributo no ano-calendário corrente ou anterior, nos termos do art. 39.
+~~§ 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular da CBS, caso tenha recebido ressarcimento de créditos desse tributo no ano-calendário corrente ou anterior, nos termos do art. 39.~~
+
+§ 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular da CBS e do IBS, caso tenha recebido ressarcimento de créditos de qualquer um desses tributos no ano-calendário corrente ou anterior, nos termos do art. 39. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 6º Aplica-se o disposto no § 5º, em relação às demais hipóteses em que a pessoa física, pessoa jurídica ou entidade sem personalidade jurídica exerça a opção facultativa pela condição de contribuinte sujeito ao regime regular, nos casos previstos neste Regulamento.
 
@@ -1374,7 +1434,9 @@ II - quando negativo, saldo a recuperar que poderá ser utilizado para ressarcim
 
 Art. 45. O saldo a recolher apurado nos termos do art. 44 deverá ser pago até o último dia útil do mês seguinte ao do período de apuração.
 
-Parágrafo único. A aferição do último dia útil a que se refere o caput será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais e municipais.
+~~Parágrafo único. A aferição do último dia útil a que se refere o caput será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais e municipais.~~
+
+Parágrafo único. A aferição do último dia útil a que se refere o caput será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais, distritais e municipais, bem como os dias sem expediente bancário. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 Art. 46. A RFB apresentará a apuração assistida do saldo da CBS do período de apuração: (Art. 46 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -1436,7 +1498,9 @@ II - aos valores de crédito presumido, nas hipóteses previstas neste Regulamen
 
 § 6º A realização de operações sujeitas à alíquota reduzida não acarretará o estorno, parcial ou integral, dos créditos apropriados pelo contribuinte em suas aquisições, salvo quando expressamente previsto neste Regulamento.
 
-§ 7º No caso de operações sujeitas à alíquota zero, serão mantidos os créditos relativos às operações anteriores, salvo quando expressamente previsto neste Regulamento. (Art. 52 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~§ 7º No caso de operações sujeitas à alíquota zero, serão mantidos os créditos relativos às operações anteriores, salvo quando expressamente previsto neste Regulamento.~~ ~~(Art. 52 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
+
+§ 7º No caso de operações sujeitas à alíquota zero, serão mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário neste Regulamento. (Art. 52 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 8º O contribuinte da CBS no regime regular poderá creditar-se dos valores dos débitos extintos relativos a fornecimentos de bens e serviços não pagos por adquirente que tenha a falência decretada, nos termos da Lei nº 11.101, de 9 de fevereiro de 2005, desde que:
 
@@ -1488,7 +1552,7 @@ Art. 53. Os créditos da CBS apropriados em cada período de apuração poderão
 
 I - compensação com o saldo a recolher da CBS vencido, não extinto e não inscrito em dívida ativa relativo a períodos de apuração anteriores, inclusive os acréscimos legais; e
 
-II - compensação com os débitos da CBS decorrentes de fatos geradores do mesmo período de apuração, observada a ordem cronológica de que trata o art. 26; § 1º, inciso I; e
+II - compensação com os débitos da CBS decorrentes de fatos geradores do mesmo período de apuração, observada a ordem cronológica de que trata o art. 26, § 1º, inciso I; e
 
 III - compensação, respectivamente, com os débitos da CBS decorrentes de fatos geradores de períodos de apuração subsequentes, observada a ordem cronológica de que trata o art. 26, § 1º, inciso I.
 
@@ -1638,7 +1702,7 @@ Art. 60. O disposto nesta Seção aplica-se a todas as hipóteses de apropriaç�
 
 ##### Subseção II — Da correção nas operações que não gerarem crédito para o adquirente
 
-Art. 61. Após o fornecimento, na hipótese de erro na emissão do documento fiscal nas operações que não gerarem crédito para o adquirente e cuja correção implicar redução no valor da CBS destacada, o fornecedor emitirá documento fiscal no valor a reduzir, cujos efeitos serão, na seguinte ordem:
+Art. 61. Após o fornecimento, na hipótese de erro na emissão do documento fiscal nas operações que não gerarem crédito para o adquirente e cuja correção implique redução no valor da CBS destacada, o fornecedor emitirá documento fiscal no valor a reduzir, cujos efeitos serão, na seguinte ordem:
 
 I - estorno da parcela não extinta do débito decorrente da operação objeto de redução; e
 
@@ -1653,6 +1717,32 @@ b) apropriação de crédito, nas demais hipóteses.
 § 2º Se o adquirente for emitente de documento fiscal, a autorização de que trata o art. 38, caput, inciso II, alínea “b”, será realizada mediante aceite pela emissão de documento fiscal.
 
 § 3º Para efeitos do restabelecimento de crédito previsto no inciso II do caput, ficam preservadas a data da apropriação e as demais características originais do crédito utilizado para compensação.
+
+#### Seção XIV-A
+
+(Incluído pelo Decreto nº 13.194, de 2026)
+
+Da correção de erros por substituição de documento fiscal
+
+Art. 61-A. Ato conjunto da RFB e do CGIBS poderá prever hipóteses de substituição do documento fiscal, após o fornecimento, em virtude de erro no preenchimento ou na emissão. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 1º A substituição a que se refere o caput implicará o desfazimento dos efeitos do documento fiscal substituído na apuração do fornecedor e do adquirente nos termos previstos em ato conjunto da RFB e do CGIBS, observado o seguinte: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - na hipótese em que o documento fiscal substituto altere o adquirente constante no documento substituído, o desfazimento dos efeitos deste observará as regras do cancelamento previstas no art. 57; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - na hipótese em que o documento fiscal substituto não altere o adquirente: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) o valor da parcela extinta da contribuição destacada no documento fiscal substituído será aproveitado para extinção da contribuição destacada no documento substituto até o limite deste, preservadas a data e a modalidade de extinção originais; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) o crédito apropriado pelo adquirente em decorrência da extinção aproveitada na forma da alínea “a” será mantido e vinculado ao documento fiscal substituto, preservadas a data da apropriação e as demais características originais. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Na hipótese de a substituição resultar em redução do valor do débito do fornecedor: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - nas operações que tenham gerado crédito ao adquirente, o desfazimento dos efeitos do documento substituído fica condicionado ao aceite do adquirente, nos termos de ato conjunto da RFB e do CGIBS; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - nas operações que não tenham gerado crédito, o desfazimento dos efeitos do documento substituído fica condicionado ao cumprimento do requisito estabelecido pelo art. 38, caput, inciso II, cuja verificação pela fiscalização poderá ocorrer em momento posterior. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Caso o documento fiscal substituído sirva de instrumento de pagamento da fatura emitida em contraprestação ao fornecimento, consideram-se atendidas as exigências previstas no § 2º. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção XV — Dos bens e serviços de uso ou consumo pessoal
 
@@ -1728,13 +1818,17 @@ VIII - benefícios educacionais a seus empregados e dependentes em decorrência 
 
 I - haja obrigação legal ou regulamentar prevista na legislação trabalhista de fornecimento para uso ou consumo por parte de seus empregados;
 
-II - veículo, equipamento de informática e aparelho de comunicação fornecido a empregado para utilização em atividades estritamente vinculadas a suas funções perante o contribuinte, desde que:
+~~II - veículo, equipamento de informática e aparelho de comunicação fornecido a empregado para utilização em atividades estritamente vinculadas a suas funções perante o contribuinte, desde que:~~
+
+II - veículo, equipamento de informática e aparelho de comunicação fornecidos a empregado para utilização em atividades vinculadas a suas funções perante o contribuinte, desde que: (Redação dada pelo Decreto nº 13.194, de 2026)
 
 a) as características do bem sejam compatíveis com as referidas funções; e
 
 b) a quantidade fornecida seja compatível com a necessidade;
 
-III - serviços de transporte, de telefonia e de conexão de dados custeados para empregados para utilização em atividades estritamente vinculadas a suas funções perante o contribuinte, desde que:
+~~III - serviços de transporte, de telefonia e de conexão de dados custeados para empregados para utilização em atividades estritamente vinculadas a suas funções perante o contribuinte, desde que:~~
+
+III - serviços de transporte, de telefonia e de conexão de dados custeados para empregados para utilização em atividades vinculadas a suas funções perante o contribuinte, desde que: (Redação dada pelo Decreto nº 13.194, de 2026)
 
 a) as características do serviço sejam compatíveis com as referidas funções; e
 
@@ -2248,7 +2342,9 @@ Parágrafo único. O prazo previsto no art. 97, § 5º, inciso I, não será int
 
 Art. 99. Também fica suspenso o pagamento da CBS no fornecimento de produtos agropecuários in natura, nos termos do art. 212, § 1º, para contribuinte do regime regular que promova industrialização destinada à exportação para o exterior: (Art. 82, § 11, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-I - cuja receita bruta decorrente de exportação para o exterior, nos três anos-calendário imediatamente anteriores ao da aquisição, tenha sido superior a 50% (cinquenta por cento) de sua receita bruta total de venda de bens e serviços no mesmo período, após excluídos os tributos incidentes sobre a venda; e
+~~I - cuja receita bruta decorrente de exportação para o exterior, nos três anos-calendário imediatamente anteriores ao da aquisição, tenha sido superior a 50% (cinquenta por cento) de sua receita bruta total de venda de bens e serviços no mesmo período, após excluídos os tributos incidentes sobre a venda; e~~
+
+I - cuja receita bruta decorrente de exportação para o exterior, nos três anos-calendário imediatamente anteriores ao da aquisição, tenha sido superior a 30% (trinta por cento) de sua receita bruta total de venda de bens e serviços no mesmo período, após excluídos os tributos incidentes sobre a venda; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - que cumpra o disposto no art. 97, caput, incisos II a V.
 
@@ -2330,7 +2426,9 @@ II - as entidades ou unidades de natureza econômico-contábil, sem fins lucrati
 
 III - as entidades de previdência complementar fechada constituídas de acordo com a Lei Complementar nº 109, de 29 de maio de 2001;
 
-IV - os fundos de investimento de que trata o art. 25, § 7º, inciso I;
+~~IV - os fundos de investimento de que trata o art. 25, § 7º, inciso I;~~
+
+IV - os fundos de investimento de que trata o art. 25, caput, inciso V, contribuintes ou não; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 V - os fundos patrimoniais instituídos nos termos da Lei nº 13.800, de 4 de janeiro de 2019;
 
@@ -2528,13 +2626,23 @@ VIII - ao consórcio de que trata o art. 278 da Lei nº 6.404, de 15 de dezembro
 
 § 1º O documento fiscal deverá ser emitido pelo fornecedor de bens ou serviços, bem como pelos responsáveis indicados neste Regulamento.
 
-§ 2º Ato conjunto da RFB e do CGIBS poderá estabelecer hipóteses de dispensa da exigência de documento fiscal para os não contribuintes.
+~~§ 2º Ato conjunto da RFB e do CGIBS poderá estabelecer hipóteses de dispensa da exigência de documento fiscal para os não contribuintes.~~
+
+§ 2º Ato conjunto da RFB e do CGIBS poderá estabelecer hipóteses de dispensa da exigência de documento fiscal para os não contribuintes e para os casos de pagamento antecipado. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 3º A obrigatoriedade de emissão de documentos fiscais de que trata este artigo produz efeitos a partir de 1º de janeiro de 2027 para: (Incluído pelo Decreto nº 13.075, de 2026)
 
 I - a pessoa física na condição de contribuinte ou de responsável tributário; e (Incluído pelo Decreto nº 13.075, de 2026)
 
 II - o produtor rural pessoa física de que trata o art. 239, caput, incisos I e II. (Incluído pelo Decreto nº 13.075, de 2026)
+
+§ 4º A obrigatoriedade de emissão de documento fiscal de que tratam os incisos I, III, VII e VIII do caput deste artigo abrange a hipótese de pagamento antecipado de que trata o art. 11, § 5º. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º Fica dispensada a emissão de que trata o § 4º caso: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - seja emitido o documento fiscal relativo ao fornecimento; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - todos os bens e serviços a que se refere o pagamento antecipado estejam abrangidos por imunidade ou isenção. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 116. Os obrigados à emissão de documento fiscal deverão observar:
 
@@ -2552,11 +2660,21 @@ Parágrafo único. Consideram-se também documentos fiscais os eventos fiscais d
 
 Art. 118. A validade do documento fiscal é assegurada pela:
 
-I - assinatura eletrônica avançada ou qualificada do emitente ou pela assinatura eletrônica qualificada do ente federativo, com base nas informações prestadas pelo emitente, nos termos da legislação aplicável e de ato conjunto da RFB e do CGIBS; e
+~~I - assinatura eletrônica avançada ou qualificada do emitente ou pela assinatura eletrônica qualificada do ente federativo, com base nas informações prestadas pelo emitente, nos termos da legislação aplicável e de ato conjunto da RFB e do CGIBS; e~~
+
+I - assinatura eletrônica qualificada do emitente ou pela assinatura eletrônica qualificada do ente federativo, com base nas informações prestadas pelo emitente, nos termos da legislação aplicável e de ato conjunto da RFB e do CGIBS; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - autorização de uso pelo sistema autorizador ou pelo sistema de recepção da RFB, do Comitê Gestor da Nota Fiscal de Serviços Eletrônica de Padrão Nacional – CGNFS-e ou do CGIBS, nos termos da Seção IV deste Capítulo.
 
-Parágrafo único. O documento fiscal somente poderá ser utilizado após a concessão de autorização de uso pela RFB, pelo CGNFS-e ou pelo CGIBS, observado o disposto na documentação técnica.
+~~Parágrafo único. O documento fiscal somente poderá ser utilizado após a concessão de autorização de uso pela RFB, pelo CGNFS-e ou pelo CGIBS, observado o disposto na documentação técnica.~~
+
+§ 1º O documento fiscal somente poderá ser utilizado após a concessão de autorização de uso pela RFB, pelo CGNFS-e ou pelo CGIBS, observado o disposto na documentação técnica. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+§ 2º Admite-se assinatura eletrônica avançada ou qualificada: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - nas interações entre contribuintes e administrações tributárias, tais como as que decorrem do envio da Declaração de Prestação de Serviços para a emissão da NFS-e ou do pedido de emissão de documento fiscal pelo regime especial da Nota Fiscal Fácil – NFF; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - nas emissões de documentos fiscais cujos emitentes sejam pessoas físicas ou MEI. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 119. Para a assinatura digital de documentos fiscais e de mensagens, bem como para o estabelecimento de conexões seguras, deverá ser utilizada assinatura eletrônica avançada ou qualificada, nos termos da legislação aplicável e de ato conjunto da RFB e do CGIBS.
 
@@ -2592,9 +2710,13 @@ II - o erro será considerado escusável para fins do inciso VI do caput.
 
 Art. 123. Considera-se que a operação está desacobertada por documento fiscal idôneo quando:
 
-I - não for emitido o documento fiscal exigido para a operação; e
+~~I - não for emitido o documento fiscal exigido para a operação; e~~
 
-II - houver a emissão em contingência sem a posterior transmissão, na forma descrita em ato conjunto da RFB e do CGIBS.
+I - não for emitido o documento fiscal exigido para a operação; ou (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - houver a emissão em contingência sem a posterior transmissão, na forma descrita em ato conjunto da RFB e do CGIBS.~~
+
+II - houver a emissão em contingência sem a posterior transmissão, na forma prevista na Seção VI deste Capítulo. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 Art. 124. Os documentos fiscais serão identificados de maneira única pela sua chave de acesso, conforme regra de formação prevista na documentação técnica do respectivo documento fiscal.
 
@@ -2748,6 +2870,26 @@ Parágrafo único. Os prazos de registro e cancelamento dos eventos fiscais deve
 
 Art. 145. O sistema autorizador ou sistema de recepção do documento fiscal poderá rejeitar o registro de evento fiscal que não atender às regras e validações estabelecidas na respectiva documentação técnica, informando ao solicitante o motivo da rejeição.
 
+#### Seção VII-A
+
+(Incluído pelo Decreto nº 13.194, de 2026)
+
+Dos eventos da Declaração de Regimes Específicos – DeRE
+
+Art. 145-A. A emissão da DeRE dar-se-á mediante o envio de eventos gerados pelo contribuinte, observado o disposto na documentação técnica, classificados em: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - eventos de tabela do contribuinte; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - eventos periódicos mensais; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - eventos periódicos transacionais. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. Os efeitos previstos no art. 112, § 2º, em relação aos débitos de CBS registrados na DeRE ocorrerão, conforme disposição específica prevista no Título VI deste Livro, mediante o envio: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - dos eventos periódicos transacionais, no momento de sua transmissão; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - dos eventos periódicos mensais, no momento da transmissão do evento de fechamento mensal. (Incluído pelo Decreto nº 13.194, de 2026)
+
 #### Seção VIII — Disposições finais
 
 Art. 146. Ficam a União, os Estados, o Distrito Federal e os Municípios obrigados a: (Art. 62, caput, incisos I e II, da Lei Complementar nº 214, de 16 de janeiro de 2025)
@@ -2786,7 +2928,7 @@ II - a manifestação terá natureza consultiva, destinando-se à preservação 
 
 III - não se aplica:
 
-a) à documentação técnica conjunta da RFB e do CGIBS relativa a atos submetidos ao rito de que trata os § 2º; e
+a) à documentação técnica conjunta da RFB e do CGIBS relativa a atos submetidos ao rito de que trata o § 2º; e
 
 b) a correções ou ajustes de atos publicados, desde que não modifiquem o mérito da medida e sejam publicados em até vinte dias após o início da produção de efeitos da publicação original.
 
@@ -3114,7 +3256,7 @@ V - os procedimentos para o registro de que trata o Capítulo I do Título II de
 
 VI - outras definições e informações necessárias para a apuração da CBS.
 
-Art. 175. O registro da declaração de importação e recolhimento da CBS será realizado pela empresa pública prestadora de serviço postal ou por empresa de courier responsável pelo despacho aduaneiro, em nome do destinatário, nas seguintes situações:
+Art. 175. O registro da declaração de importação e recolhimento da CBS serão realizados pela empresa pública prestadora de serviço postal ou por empresa de courier responsável pelo despacho aduaneiro, em nome do destinatário, nas seguintes situações:
 
 I - enquanto não forem implementadas disposições diversas no ato conjunto referido no art. 174; ou
 
@@ -3364,9 +3506,13 @@ II - de veículos de transporte de carga destinados a transportador autônomo de
 
 Parágrafo único. A redução de alíquotas de que trata:
 
-I - o inciso I do caput se aplica aos bens relacionados na Tabela II do Anexo IV; e
+~~I - o inciso I do caput se aplica aos bens relacionados na Tabela II do Anexo IV; e~~
 
-II - o inciso II do caput se aplica aos bens relacionados na Tabela III do Anexo IV.
+I - o inciso I do caput se aplica aos bens relacionados na Tabela I do Anexo V; e (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - o inciso II do caput se aplica aos bens relacionados na Tabela III do Anexo IV.~~
+
+II - o inciso II do caput se aplica aos bens relacionados na Tabela II do Anexo V. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 Art. 198. Para fins do disposto nesta Seção, também serão considerados bens incorporados ao ativo imobilizado aqueles com a mesma natureza e que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como ativo de contrato, intangível ou financeiro. (Art. 111 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -3390,7 +3536,7 @@ Art. 200. Ficam disciplinados, nos termos deste Título, os regimes diferenciado
 
 § 2º A alteração das operações com bens ou com serviços beneficiadas pelos regimes diferenciados de que trata este Capítulo, mediante acréscimo, exclusão ou substituição, somente entrará em vigor após o cumprimento do disposto nos § 9º e § 11 do art. 156-A da Constituição.
 
-§ 3º Desde que seus efeitos, considerados conjuntamente a cada período de revisão, não resultem em elevação superior a 0,02% (dois centésimos por cento) da alíquota de referência da CBS, o disposto no § 2º não se aplica às hipóteses de inclusão de:
+§ 3º Desde que seus efeitos, considerados conjuntamente a cada período de revisão, não resultem em elevação superior a 0,02 (dois centésimos) de ponto percentual da alíquota de referência da CBS, o disposto no § 2º não se aplica às hipóteses de inclusão de:
 
 I - dispositivos médicos relacionados no Anexo IV ou no Anexo XII da Lei Complementar nº 214, de 16 de janeiro de 2025;
 
@@ -3626,7 +3772,7 @@ II - nas hipóteses dos inciso I, alínea “b”, e o inciso II, alínea “b�
 
 § 7º Na hipótese a que se refere o inciso I, alínea “b”, do § 4º, o contribuinte responsável pela operação que encerrar a fase do diferimento deverá recolher, mediante ajuste na apuração da CBS do período em que ocorrer o encerramento, o valor da CBS diferido, calculado com base na alíquota vigente na data da ocorrência do fato gerador da operação diferida.
 
-§ 8º Fica dispensado o recolhimento da CBS a que se refere o 7º caso seja permitida a apropriação de crédito pelo fornecedor, nos termos previstos nos art. 47 a art. 61.
+§ 8º Fica dispensado o recolhimento da CBS a que se refere o § 7º caso seja permitida a apropriação de crédito pelo fornecedor, nos termos previstos nos art. 47 a art. 61.
 
 #### Seção XI — Das produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais
 
@@ -4014,9 +4160,13 @@ IV - a governança a ser adotada para recebimento e avaliação dos projetos.
 
 ### CAPÍTULO VII — DO PRODUTOR RURAL E DO PRODUTOR RURAL INTEGRADO NÃO CONTRIBUINTE
 
-Art. 238. Para fins deste Regulamento, considera-se:
+~~Art. 238. Para fins deste Regulamento, considera-se:~~
 
-I - produtor rural - a pessoa física ou jurídica que explore, em área própria, arrendada, cedida ou em regime de parceria ou integração, exclusivamente as seguintes atividades:
+Art. 238. Para fins deste Regulamento, considera-se produtor rural: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~I - produtor rural - a pessoa física ou jurídica que explore, em área própria, arrendada, cedida ou em regime de parceria ou integração, exclusivamente as seguintes atividades:~~
+
+I - a pessoa física ou jurídica que explore, em área própria, arrendada, cedida ou em regime de parceria ou integração, exclusivamente as seguintes atividades: (Redação dada pelo Decreto nº 13.194, de 2026)
 
 a) agricultura;
 
@@ -4028,7 +4178,11 @@ d) exploração animal; ou
 
 e) transformação de produtos decorrentes da atividade rural, sem que sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou pelo criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, com uso exclusivo de matéria-prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite e o acondicionamento do mel e do suco de laranja em embalagem de apresentação; e
 
-II - produtor rural integrado- o produtor agrossilvipastoril, pessoa física ou jurídica, que, individualmente ou de forma associativa, com ou sem a cooperação laboral de empregados, vincula-se ao integrador por meio de contrato de integração vertical, recebendo bens ou serviços para a produção e para o fornecimento de matéria-prima, bens intermediários ou bens de consumo final. (Art. 164, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~II - produtor rural integrado- o produtor agrossilvipastoril, pessoa física ou jurídica, que, individualmente ou de forma associativa, com ou sem a cooperação laboral de empregados, vincula-se ao integrador por meio de contrato de integração vertical, recebendo bens ou serviços para a produção e para o fornecimento de matéria-prima, bens intermediários ou bens de consumo final. (Art. 164, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
+
+II - integrado, o produtor agrossilvipastoril, pessoa física ou jurídica, que, individualmente ou de forma associativa, com ou sem a cooperação laboral de empregados, vincula-se ao integrador por meio de contrato de integração vertical, recebendo bens ou serviços para a produção e para o fornecimento de matéria-prima, bens intermediários ou bens de consumo final; e (Art. 164, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
+
+III - a pessoa física ou jurídica que realiza atividade de aquicultura ou de pesca. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Parágrafo único. Inclui-se no inciso I, alínea “c”, do caput o cultivo de florestas que se destinem ao corte para comercialização, consumo ou industrialização.
 
@@ -4504,7 +4658,9 @@ b) inferior ao obrigatório, ouvida a ANP, e que o tributo tenha sido recolhido 
 
 § 1º A distribuidora recolherá a CBS prevista no inciso II, alínea “a”, do caput por meio da multiplicação do volume de EAC excedido pela respectiva alíquota específica.
 
-§ 2º Para fins do ressarcimento de que trata o inciso II, alínea “b”, do caput , a distribuidora de combustível deverá protocolar requerimento, que será decidido pelo CGIBS.
+~~§ 2º Para fins do ressarcimento de que trata o inciso II, alínea “b”, do caput , a distribuidora de combustível deverá protocolar requerimento, que será decidido pelo CGIBS.~~
+
+§ 2º Para fins do ressarcimento de que trata o inciso II, alínea “b”, do caput, a distribuidora de combustível deverá protocolar requerimento, que será decidido pela RFB. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 #### Seção VI — Dos créditos na aquisição de combustíveis submetidos ao regime de tributação monofásica
 
@@ -4540,7 +4696,9 @@ I - operações de crédito, incluídas as operações de captação e repasse, 
 
 II - operações de câmbio, inclusive quando cobrado por tarifa ou comissão;
 
-III - operações com títulos e valores mobiliários, incluídas a aquisição, negociação, liquidação, custódia, corretagem, distribuição e outras formas de intermediação, bem como a atividade de assessor de investimento e de consultor de valores mobiliários;
+~~III - operações com títulos e valores mobiliários, incluídas a aquisição, negociação, liquidação, custódia, corretagem, distribuição e outras formas de intermediação, bem como a atividade de assessor de investimento e de consultor de valores mobiliários;~~
+
+III - operações com títulos e valores mobiliários, incluídas aquisição, negociação, liquidação, custódia, escrituração, corretagem, distribuição e outras formas de intermediação, bem como as atividades de assessor de investimento e de consultor de valores mobiliários; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 IV - operações de securitização;
 
@@ -4660,6 +4818,8 @@ b) de modo habitual ou em volume que caracterize atividade econômica; ou
 
 c) de forma profissional, ainda que a profissão não seja regulamentada.
 
+§ 2º-A Sem prejuízo do disposto no art. 7º, a sujeição dos fornecedores referidos nos § 1º e § 2º ao regime específico previsto neste Capítulo aplica-se somente às atividades por eles realizadas que correspondam aos serviços financeiros previstos no art. 269, afastando-se o enquadramento para as demais operações, desde que essas não se caracterizem como intermediação financeira ou fornecimento de outro serviço a terceiros, nos termos dos § 3º e § 4º. (Incluído pelo Decreto nº 13.194, de 2026)
+
 § 3º Desde que não caracterize intermediação financeira ou fornecimento de outro serviço a terceiros, não se enquadram no inciso VI do § 2º as seguintes operações:
 
 I - aquisição, negociação, liquidação de títulos e valores mobiliários ou de moeda estrangeira; e
@@ -4685,6 +4845,8 @@ Art. 271. Os serviços que, por disposição regulatória, somente possam ser pr
 § 1º Para fins do disposto no caput, consideram-se instituições financeiras bancárias os bancos de qualquer espécie e as caixas econômicas, de que trata o art. 270, § 1º, incisos I e II.
 
 § 2º Os serviços de manutenção e encerramento de conta de pagamento pré-paga e pós-paga prestados por instituições de pagamento e remunerados por tarifa e comissão também ficam sujeitos às normas gerais de incidência da CBS previstas no Título I deste Livro.
+
+§ 3º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 272. Ficam igualmente sujeitos às normas gerais de incidência da CBS previstas no Título I deste Livro e, se for o caso, aos regimes diferenciados de que trata o Título V deste Livro e não se sujeitam ao disposto no regime específico deste Capítulo os demais serviços que forem prestados pelos fornecedores de que trata o art. 270 e não forem definidos como serviços financeiros no art. 269. (Art. 184, § 3º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4732,7 +4894,11 @@ Aliq CBS: alíquota da CBS aplicável ao fornecimento, expressa em percentual; e
 
 Aliq IBS: alíquota do IBS aplicável ao fornecimento, expressa em percentual.
 
-Art. 275. No fornecimento de serviços financeiros previstos no art. 269, quando remunerados por margem, para efeitos de mensuração individualizada da CBS incidente sobre a operação, serão considerados, para fins de cálculo, os valores equivalentes ao crédito a que o adquirente ou o destinatário do regime regular teria direito na aquisição dos referidos serviços para fins de:
+§ 3º A aferição da base de cálculo na forma do inciso II do § 1º e do § 2º aplica-se, inclusive, aos fornecimentos referidos no art. 145-A, parágrafo único, inciso I, em relação aos quais este Regulamento preveja deduções de base de cálculo. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~Art. 275. No fornecimento de serviços financeiros previstos no art. 269, quando remunerados por margem, para efeitos de mensuração individualizada da CBS incidente sobre a operação, serão considerados, para fins de cálculo, os valores equivalentes ao crédito a que o adquirente ou o destinatário do regime regular teria direito na aquisição dos referidos serviços para fins de:~~
+
+Art. 275. No fornecimento de serviços financeiros previstos no art. 269, nas hipóteses em que seja aplicável o art. 145-A, parágrafo único, inciso II, a mensuração individualizada da CBS incidente sobre a operação considerará os valores equivalentes ao crédito a que o adquirente ou o destinatário do regime regular teria direito na aquisição dos referidos serviços, para fins de: (Redação dada pelo Decreto nº 13.194, de 2026)
 
 I - recolhimento pelo adquirente de que trata o art. 36;
 
@@ -4740,7 +4906,21 @@ II - programas de incentivo à cidadania fiscal de que trata o art. 515;
 
 III - devolução personalizada de que trata o Título VII do Livro II;
 
-IV - outras hipóteses previstas em ato conjunto da RFB e do CGIBS.
+~~IV - outras hipóteses previstas em ato conjunto da RFB e do CGIBS.~~
+
+IV - compras governamentais de que trata o Título VIII do Livro I; (Incluído pelo Decreto nº 13.194, de 2026)
+
+V - aquisições por fundos garantidores e executores de políticas públicas, salvo pelo FGTS; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+VI - outras hipóteses previstas em ato conjunto da RFB e do CGIBS. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. A regra de mensuração individualizada, para fins do disposto nos incisos II a VI do caput deste artigo, não se aplica aos fornecimentos dos seguintes serviços financeiros, nos casos em que seja aplicável o disposto no art. 145-A, parágrafo único, inciso II, hipótese em que serão observadas: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - para o arrendamento mercantil, as regras de distribuição previstas no art. 113, caput, inciso II, alínea “b”, da Lei Complementar nº 227, de 13 de janeiro de 2026; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - para seguros de pessoas sem cobertura por sobrevivência e seguros de ramos elementares, as regras de distribuição previstas no art. 113, caput, inciso II, alínea “j”, da Lei Complementar nº 227, de 13 de janeiro de 2026; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - para previdência complementar e seguros de pessoas com cobertura por sobrevivência, as regras de distribuição previstas no art. 113, caput, inciso II, alínea “k”, da Lei Complementar nº 227, de 13 de janeiro de 2026. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 276. As deduções da base de cálculo previstas neste Capítulo restringem-se a operações autorizadas por órgão governamental de que trata o art. 270, caput, desde que realizadas nos limites operacionais previstos na legislação pertinente, vedada a dedução de qualquer despesa administrativa. (Art. 187 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4754,7 +4934,17 @@ Parágrafo único. A dedução de que trata o caput poderá ser feita no prazo d
 
 Art. 279. Os contribuintes sujeitos ao regime específico de serviços financeiros poderão apropriar e utilizar o crédito de CBS sobre as suas aquisições de bens e serviços, obedecido o disposto nos art. 47 a art. 61, salvo quando houver previsão de dedução de base de cálculo relativa ao bem ou serviço adquirido. (Art. 302 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-Parágrafo único. A apuração da CBS no regime específico de serviços financeiros não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.
+~~Parágrafo único. A apuração da CBS no regime específico de serviços financeiros não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+§ 1º A apuração da CBS no regime específico de serviços financeiros não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto neste artigo: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 280. Fica vedada a apropriação de crédito de CBS sobre os valores que forem deduzidos da base de cálculo, assim como a dedução em duplicidade de qualquer valor. (Art. 303 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4776,7 +4966,9 @@ I - os associados tomadores de operações de crédito com sociedades cooperativ
 
 II - os tomadores de operações de crédito referenciadas em moeda estrangeira e os emissores de títulos de dívida referenciados em moeda estrangeira, observado o disposto no art. 292.
 
-Art. 285. Os créditos da CBS na aquisição de serviços financeiros, nas hipóteses previstas neste Capítulo, serão apropriados, com base nas informações prestadas na DeRE, referida no Capítulo II do Título II deste Livro, à RFB e ao CGIBS, e ficarão sujeitos ao disposto nos art. 47 a art. 61. (Art. 190 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~Art. 285. Os créditos da CBS na aquisição de serviços financeiros, nas hipóteses previstas neste Capítulo, serão apropriados, com base nas informações prestadas na DeRE, referida no Capítulo II do Título II deste Livro, à RFB e ao CGIBS, e ficarão sujeitos ao disposto nos art. 47 a art. 61. (Art. 190 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
+
+Art. 285. Os créditos da CBS na aquisição de serviços financeiros, nas hipóteses previstas neste Capítulo, serão apropriados com base nas informações prestadas em eventos periódicos transacionais na DeRE e ficarão sujeitos ao disposto nos art. 47 a art. 61. (Art. 190 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
 #### Seção III — Das operações de crédito, de câmbio, com títulos e valores mobiliários, de securitização e de faturização
 
@@ -4792,7 +4984,7 @@ IV - encargos financeiros reconhecidos como despesas, ainda que contabilizados n
 
 V - perdas incorridas no recebimento de créditos decorrentes das atividades das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil nas operações com serviços financeiros de que trata o art. 269, caput, incisos I a III, e perdas na cessão desses créditos e na concessão de descontos, desde que sejam realizadas a valor de mercado, obedecidas, ainda, em todos os casos, as mesmas regras de dedutibilidade da legislação do imposto de renda aplicáveis a essas perdas para os períodos de apuração iniciados a partir de 1º de janeiro de 2027; e
 
-VI - despesas com assessores de investimento, consultores de valores mobiliários e correspondentes registrados no Banco Central do Brasil, relativas às operações de que trata o art. 269, caput, incisos I a III, desde que esses serviços não tenham sido prestados por empregados ou administradores da empresa, comprovadas por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores imobiliários e pelos correspondentes registrados no Banco Central do Brasil.
+VI - despesas com assessores de investimento, consultores de valores mobiliários e correspondentes registrados no Banco Central do Brasil, relativas às operações de que trata o art. 269, caput, incisos I a III, desde que esses serviços não tenham sido prestados por empregados ou administradores da empresa, comprovadas por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores mobiliários e pelos correspondentes registrados no Banco Central do Brasil.
 
 § 1º O conceito de receitas das operações:
 
@@ -4812,7 +5004,9 @@ II - corresponde à diferença entre o valor de alienação do ativo e o seu cus
 
 § 7º As receitas e despesas com instrumentos financeiros derivativos contratados pelas entidades que realizam as operações previstas neste artigo também serão computadas na base de cálculo.
 
-§ 8º Não são consideradas receitas dos serviços de que trata o caput, vedada a dedução das respectivas despesas financeiras de captação para aferição da base de cálculo, as auferidas em operações de crédito realizadas entre a cooperativa e o associado:
+~~§ 8º Não são consideradas receitas dos serviços de que trata o caput, vedada a dedução das respectivas despesas financeiras de captação para aferição da base de cálculo, as auferidas em operações de crédito realizadas entre a cooperativa e o associado:~~
+
+§ 8º Não são consideradas receitas dos serviços de que trata o caput deste artigo, vedada a dedução das respectivas despesas financeiras de captação para aferição da base de cálculo, as auferidas em operações de crédito realizadas entre a cooperativa que exercer a opção de que trata o art. 391 e o associado: (Redação dada pelo Decreto nº 13.194, de 2026)
 
 I - com recursos próprios da cooperativa ou dos associados; ou
 
@@ -4822,7 +5016,17 @@ II - com recursos públicos, direcionados, equalizados ou de fundos oficiais ou 
 
 § 10. Para fins do § 9º, não são fornecimentos acessórios aqueles remunerados por tarifas e comissões expressos no art. 269, caput, incisos I a III.
 
-§ 11. Para os serviços remunerados por tarifa ou comissão de que trata o art. 269, caput, incisos I a III, considera-se base de cálculo o valor da remuneração subtraídas as deduções permitidas nesta Seção, desde que comprovada por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores imobiliários e pelos correspondentes registrados no Banco Central do Brasil e quando prestado a contribuinte do regime regular, individualizável por operação.
+~~§ 11. Para os serviços remunerados por tarifa ou comissão de que trata o art. 269, caput, incisos I a III, considera-se base de cálculo o valor da remuneração subtraídas as deduções permitidas nesta Seção, desde que comprovada por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores imobiliários e pelos correspondentes registrados no Banco Central do Brasil e quando prestado a contribuinte do regime regular, individualizável por operação.~~
+
+§ 11. Para os serviços remunerados por tarifa ou comissão de que trata o art. 269, caput, incisos I a III, observar-se-á o seguinte: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+I - considera-se base de cálculo o valor da remuneração subtraídas as deduções permitidas nesta Seção, desde que comprovadas por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores mobiliários e pelos correspondentes registrados no Banco Central do Brasil; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - na hipótese em que o serviço for fornecido para contribuinte do regime regular da CBS, a dedução de que trata o inciso I fica condicionada à individualização das operações nos eventos transacionais da DeRE do fornecedor de serviços financeiros; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 12. Ressalvado o disposto no inciso II do § 11, relativamente aos serviços de que trata o caput deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 287. Ficam sujeitas à incidência da CBS pela alíquota prevista no art. 480 as operações de securitização e de faturização (factoring) de que trata o art. 269, caput, incisos IV e V. (Art. 193 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4842,11 +5046,41 @@ II - despesas da securitização, consistindo na emissão, distribuição, cust�
 
 § 6º Não ficam sujeitos à incidência da CBS os cotistas dos fundos a que se refere o § 5º.
 
-Art. 288. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e sejam tomadores de operações de crédito de que trata o art. 269, caput, inciso I, poderão apropriar créditos da CBS pela mesma alíquota devida sobre essas operações de crédito, aplicada sobre as despesas financeiras relativas a essas operações efetivamente pagas, pelo regime de caixa e calculadas a partir das seguintes deduções sobre o valor de cada parcela, após a data de seu pagamento: (Art. 194 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+§ 7º Nas operações de securitização em que haja instituição de regime fiduciário sobre os direitos creditórios e sobre os bens e direitos que sejam objeto de garantia pactuada em favor do pagamento de títulos e valores mobiliários representativos de operações de securitização, o desconto aplicado na liquidação, as despesas financeiras de captação, as despesas de securitização e as perdas referidas no § 2º serão considerados na apuração da base de cálculo somente no momento e na proporção em que houver transferência de qualquer desses elementos ou de seus saldos para o patrimônio próprio da securitizadora. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 8º Nas hipóteses de serviços remunerados por tarifas e comissões relacionadas às operações de securitização, incluída a cobrança de valores por parte da securitizadora a título de distribuição, estruturação, administração dos patrimônios separados ou quaisquer outros valores previstos no termo de securitização, ainda que a cobrança seja realizada diretamente contra o cedente ou contra terceiros envolvidos na operação: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - considera-se base de cálculo o valor da remuneração, sem qualquer dedução; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - aplica-se o disposto no art. 145-A, parágrafo único, inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - o cedente dos direitos creditórios poderá se apropriar do crédito correspondente à CBS paga pela securitizadora, nos termos do art. 292. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~Art. 288. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e sejam tomadores de operações de crédito de que trata o art. 269, caput, inciso I, poderão apropriar créditos da CBS pela mesma alíquota devida sobre essas operações de crédito, aplicada sobre as despesas financeiras relativas a essas operações efetivamente pagas, pelo regime de caixa e calculadas a partir das seguintes deduções sobre o valor de cada parcela, após a data de seu pagamento: (Art. 194 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
+
+Art. 288. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e sejam tomadores de operações de crédito de que trata o art. 269, caput, inciso I, poderão apropriar créditos da CBS pela mesma alíquota devida sobre essas operações de crédito, aplicada sobre as despesas financeiras relativas a essas operações efetivamente pagas, pelo regime de caixa e calculadas a partir das seguintes deduções sobre o valor de cada parcela, sem CBS e IBS inclusos, após a data de seu pagamento: (Art. 194 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
 I - o montante referente ao valor do principal contido em cada parcela, obedecidas as regras de amortização previstas no contrato; e
 
 II - o montante correspondente à aplicação da taxa Selic sobre o principal, calculada com base na taxa de juros média praticada nas operações compromissadas com títulos públicos federais com prazo de um dia útil.
+
+Parágrafo único. Nas hipóteses em que os valores das parcelas forem fixados em contrato com CBS e IBS inclusos, o valor resultante das deduções previstas nos incisos I e II do caput deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS = [(Parcela – Principal – Juros Selic) / (1 + aliq CBS + aliq IBS)] x aliq CBS (Incluído pelo Decreto nº 13.194, de 2026)
+
+Considerando-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS - crédito de CBS a ser apropriado pelo tomador da operação de crédito; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parcela - valor da parcela da operação, com CBS e IBS inclusos; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Principal - valor do principal a que se refere o inciso I do caput; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Juros Selic - montante correspondente à aplicação da taxa Selic sobre o principal a que se refere o inciso II do caput; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq CBS - alíquota da CBS aplicável às operações de crédito, expressa em percentual; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq IBS - alíquota do IBS aplicável às operações de crédito, expressa em percentual. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 289. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e emitam títulos de dívida, incluídas as debêntures e notas comerciais, poderão apropriar créditos na forma do art. 288, durante o período em que o título ou valor mobiliário for detido por contribuinte no regime específico desta Seção. (Art. 195 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4858,23 +5092,59 @@ II - o devedor não apropriará créditos.
 
 § 2º A sistemática de que trata o § 1º também se aplicará ao credor no regime específico de que trata esta Seção que detiver os títulos de dívida por meio de fundo de investimento exclusivo, cuja carteira seja composta por, no mínimo, 95% (noventa e cinco por cento) desses títulos.
 
-Art. 290. O tomador dos serviços de cessão de recebíveis, antecipação, desconto, securitização e faturização (factoring) de que trata o art. 269, caput, incisos I, IV e V, que seja contribuinte no regime regular e não esteja sujeito ao regime específico desta Seção poderá apropriar créditos nessas operações, em relação à parcela do deságio aplicado, no momento da liquidação antecipada do recebível, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. (Art. 196 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+§ 3º Para fins do disposto no § 2º, será considerado fundo de investimento exclusivo aquele que cumprir as regras previstas na regulamentação da Comissão de Valores Mobiliários. (Incluído pelo Decreto nº 13.194, de 2026)
 
-Parágrafo único. Para a apropriação de créditos prevista no caput, será utilizada a taxa de juros correspondente ao contrato de DI futuro cujo vencimento seja o mais próximo da data de vencimento do recebível, aplicando-se, no caso de haver dois vencimentos equidistantes, a menor taxa de juros dentre as duas.
+~~Art. 290. O tomador dos serviços de cessão de recebíveis, antecipação, desconto, securitização e faturização (factoring) de que trata o art. 269, caput, incisos I, IV e V, que seja contribuinte no regime regular e não esteja sujeito ao regime específico desta Seção poderá apropriar créditos nessas operações, em relação à parcela do deságio aplicado, no momento da liquidação antecipada do recebível, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. (Art. 196 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
 
-Art. 291. Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, quando ocorrer:
+Art. 290. O tomador dos serviços de cessão de recebíveis, antecipação, desconto, securitização e faturização (factoring) de que trata o art. 269, caput, incisos I, IV e V, que seja contribuinte no regime regular e não esteja sujeito ao regime específico desta Seção poderá apropriar créditos nessas operações, em relação à parcela do deságio aplicado, sem CBS e IBS inclusos, no momento da liquidação antecipada do recebível, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. (Art. 196 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
-I - a extinção total do débito de CBS devido pelo fornecedor de serviços financeiros, ou caso a base de cálculo por ele aferida seja zero ou negativa, o crédito da CBS será integralmente apropriado pelo adquirente, sendo devido na mesma data de vencimento se houvesse débito;
+~~Parágrafo único. Para a apropriação de créditos prevista no caput, será utilizada a taxa de juros correspondente ao contrato de DI futuro cujo vencimento seja o mais próximo da data de vencimento do recebível, aplicando-se, no caso de haver dois vencimentos equidistantes, a menor taxa de juros dentre as duas.~~
 
-II - a extinção parcial do débito de CBS devido pelo fornecedor de serviços financeiros, o crédito da CBS será apropriado pelo adquirente na mesma proporção da CBS extinta em relação ao total da CBS devida;
+§ 1º Para a apropriação de créditos prevista no caput, será utilizada a taxa de juros correspondente ao contrato de DI futuro cujo vencimento seja o mais próximo da data de vencimento do recebível, aplicando-se, no caso de haver dois vencimentos equidistantes, a menor taxa de juros dentre as duas. (Redação dada pelo Decreto nº 13.194, de 2026)
 
-III - o inadimplemento total da CBS devida pelo fornecedor de serviços financeiros, o crédito da CBS não será apropriado pelo adquirente.
+§ 2º Nas hipóteses em que o valor da parcela do deságio aplicado for fixado em contrato com CBS e IBS inclusos, o valor da diferença de que trata o caput deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS = [(Deságio – Curva DI futura) / (1 + aliq CBS + aliq IBS)] x aliq CBS (Incluído pelo Decreto nº 13.194, de 2026)
+
+Considerando-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS - crédito de CBS a ser apropriado pelo tomador dos serviços de que trata o caput; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Deságio - valor da parcela do deságio aplicado, com CBS e IBS inclusos; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Curva DI futura - valor correspondente ao deságio que seria aplicável conforme a curva de juros futuros da taxa DI, observado o disposto no § 1º; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq CBS - alíquota da CBS aplicável às operações de que trata o caput, expressa em percentual; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq IBS - alíquota do IBS aplicável às operações de que trata o caput, expressa em percentual. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Na hipótese do art. 287, § 7º, o cedente dos direitos creditórios que seja contribuinte no regime regular poderá apropriar créditos da CBS com base nos valores dos tributos pagos pela securitizadora. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~Art. 291. Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, quando ocorrer:~~
+
+Art. 291. Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, caso o contribuinte sujeito ao regime específico: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~I - a extinção total do débito de CBS devido pelo fornecedor de serviços financeiros, ou caso a base de cálculo por ele aferida seja zero ou negativa, o crédito da CBS será integralmente apropriado pelo adquirente, sendo devido na mesma data de vencimento se houvesse débito;~~
+
+I - tenha débito de CBS declarado nos termos do art. 145-A, parágrafo único, inciso II, à medida que o débito for extinto, os créditos serão apropriados pelo adquirente em ordem cronológica das informações prestadas nos eventos periódicos transacionais da DeRE, observado o disposto no parágrafo único deste artigo; ou (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - a extinção parcial do débito de CBS devido pelo fornecedor de serviços financeiros, o crédito da CBS será apropriado pelo adquirente na mesma proporção da CBS extinta em relação ao total da CBS devida;~~
+
+II - não tenha débito de CBS declarado nos termos do art. 145-A, parágrafo único, inciso II, em razão de sua base de cálculo ser zero ou negativa, o crédito da CBS será integralmente apropriado pelo adquirente na data de vencimento prevista no art. 45. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~III - o inadimplemento total da CBS devida pelo fornecedor de serviços financeiros, o crédito da CBS não será apropriado pelo adquirente.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. Na hipótese do inciso I do caput, se a totalidade de créditos da CBS a serem apropriados pelos adquirentes de serviços financeiros for: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - igual ou inferior ao débito registrado, os créditos da CBS serão apropriados na mesma medida do débito extinto; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - superior ao débito registrado, os créditos da CBS serão apropriados na mesma proporção do débito extinto em relação ao total do débito. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 292. Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção poderão apropriar créditos da CBS, com base nos valores pagos pelo fornecedor, sobre as tarifas e comissões relativas às operações de que trata o art. 269, caput, incisos I a V. (Art. 198 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 § 1º Aplica-se também o disposto no caput deste artigo às aquisições realizadas pelas entidades sujeitas ao regime específico desta Seção, desde que a respectiva despesa não seja deduzida da base de cálculo.
 
-§ 2º O disposto neste artigo não se aplica às tarifas e comissões de que trata o art. 286, § 9º, cujo direito à apropriação do crédito terá o mesmo tratamento tributário do fornecimento principal disposto no art. 287.
+§ 2º O disposto neste artigo não se aplica às tarifas e comissões de que trata o art. 286, § 9º, cujo direito à apropriação do crédito terá o mesmo tratamento tributário do fornecimento principal disposto nos art. 288 a art. 290.
 
 Art. 293. Fica vedada a apropriação de créditos da CBS na aquisição dos serviços financeiros de que trata o art. 269, caput, incisos I a V, que não estiverem permitidos expressamente nos art. 288 a art. 292. (Art. 199 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -4914,6 +5184,8 @@ b) no caso dos demais bens, à alíquota aplicável à venda do bem.
 
 § 3º A dedução das despesas de depreciação do bem arrendado implica vedação à apropriação, pelo arrendador, do crédito da CBS relativo à aquisição desse bem.
 
+§ 4º Relativamente aos serviços de que trata esta Seção, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 296. O contratante de arrendamento mercantil operacional que seja contribuinte da CBS sujeito ao regime regular e não esteja sujeito ao regime específico desta Seção ou da Seção V deste Capítulo poderá aproveitar créditos com base no valor das parcelas das contraprestações do arrendamento mercantil e no valor de alienação do bem, na medida do efetivo pagamento, pelo regime de caixa, pela mesma alíquota aplicável à receita de arrendamento correspondente. (Art. 203 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 #### Seção V — Do arrendamento mercantil financeiro
@@ -4944,13 +5216,21 @@ II - corresponderá, no mínimo, ao custo de aquisição do bem arrendado, indep
 
 § 4º Poderão ser deduzidas da base de cálculo de que trata o inciso I do caput as despesas financeiras com captação de recursos, observado o disposto no art. 277, na proporção da participação das receitas das parcelas das contraprestações obtidas em operações que não gerarem créditos de CBS para o arrendatário em relação ao total das receitas das parcelas das contraprestações.
 
+§ 5º Relativamente aos serviços de que trata esta Seção: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - em relação à base de cálculo de que trata o inciso I do caput deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - em relação à base de cálculo de que trata o inciso II do caput deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 298. O contratante de arrendamento mercantil financeiro que seja contribuinte da CBS sujeito ao regime regular e não esteja sujeito ao regime específico desta Seção ou da Seção IV deste Capítulo poderá aproveitar créditos desse tributo com base no valor das parcelas das contraprestações do arrendamento mercantil e do valor residual do bem, na medida do efetivo pagamento, pelo regime de caixa, pela mesma alíquota aplicável à receita de arrendamento correspondente. (Art. 203 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 #### Seção VI — Da Administração de Consórcio
 
 Art. 299. Na administração de consórcio de que trata o art. 269, caput, inciso VII, para fins de determinação da base de cálculo, as receitas dos serviços compreendem todas as tarifas, comissões e taxas, bem como os respectivos encargos, multas e juros, decorrentes de contrato de participação em grupo de consórcio, efetivamente pagas, pelo regime de caixa. (Art. 204 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-§ 1º A administradora do consórcio poderá deduzir da base de cálculo os valores referentes aos serviços de intermediação de que trata o art. 269, caput, inciso XV, mediante comprovação por documento fiscal idôneo e desde que a dedução seja individualizável por operação.
+~~§ 1º A administradora do consórcio poderá deduzir da base de cálculo os valores referentes aos serviços de intermediação de que trata o art. 269, caput, inciso XV, mediante comprovação por documento fiscal idôneo e desde que a dedução seja individualizável por operação.~~
+
+§ 1º A administradora do consórcio poderá deduzir da base de cálculo os valores referentes às despesas incorridas com serviços de intermediação de que trata o art. 269, caput, inciso XV, mediante comprovação por documento fiscal idôneo e desde que a dedução seja individualizável por operação. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 2º Nas hipóteses em que o consorciado for contribuinte do regime regular da CBS, a dedução de que trata o § 1º fica condicionada à individualização do destinatário na DeRE da administradora de consórcio.
 
@@ -4972,6 +5252,8 @@ III - aplicam-se ao adquirente as mesmas regras relativas à CBS que seriam apli
 
 IV - a administradora do consórcio ficará sujeita à incidência da CBS sobre a remuneração pelo serviço prestado e não será responsável pelos tributos devidos pelo consorciado nos termos do inciso II, alínea “b”, deste parágrafo.
 
+§ 6º Relativamente aos serviços de que trata esta Seção, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 300. O contribuinte da CBS no regime regular que, na condição de consorciado, adquirir serviços de administração de consórcio, poderá apropriar créditos da CBS com base nos valores pagos pela administradora sobre esses serviços. (Art. 205 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 Art. 301. Os serviços de intermediação de consórcio de que trata o art. 269, caput, inciso XV, ficarão sujeitos à incidência da CBS sobre o valor da operação, pela mesma alíquota aplicável aos serviços de administração de consórcios. (Art. 206 da Lei Complementar nº 214, de 16 de janeiro de 2025)
@@ -4989,6 +5271,8 @@ II - ficarão sujeitos às mesmas alíquotas da CBS aplicáveis aos serviços de
 Art. 302. A gestão e a administração de recursos de que trata o 269, caput, inciso VIII, ficam sujeitas à incidência da CBS em regime específico, de acordo com o disposto nesta Seção. (Art. 207 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 Art. 303. A base de cálculo da CBS no regime específico desta Seção é composta pela totalidade das receitas advindas das operações de gestão e administração de recursos, inclusive de fundos de investimento. (Art. 185 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+
+Parágrafo único. Relativamente aos serviços de gestão e administração de recursos, inclusive de fundos de investimento, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 304. As alíquotas da CBS sobre os serviços prestados aos fundos de investimento que não forem serviços financeiros de que trata o art. 269 seguirão o disposto nas normas gerais de incidência da CBS previstas no Título I deste Livro e, se for o caso, nos regimes diferenciados de que trata o Título V deste Livro. (Art. 208 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5022,7 +5306,9 @@ III - pelos demais estabelecimentos bancários.
 
 Art. 309. Não ficam sujeitas à incidência da CBS as operações relacionadas aos demais fundos garantidores e executores de políticas públicas, inclusive de habitação e de desenvolvimento regional, previstos em lei. (Art. 213 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-§ 1º As operações relacionadas aos fundos garantidores e executores de que trata o caput incluem os serviços de administração e operacionalização prestados ao fundo.
+~~§ 1º As operações relacionadas aos fundos garantidores e executores de que trata o caput incluem os serviços de administração e operacionalização prestados ao fundo.~~
+
+§ 1º As operações relacionadas aos fundos garantidores e executores de que trata o caput incluem os serviços de administração e operacionalização prestados ao fundo e às operações de crédito destinadas ao atendimento de sua finalidade. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 2º Os fundos de que trata o caput não são contribuintes da CBS.
 
@@ -5052,13 +5338,63 @@ IV - bens e serviços importados das bandeiras de cartões pelos instituidores e
 
 § 4º Aplica-se o disposto no § 3º para fins da determinação da base de cálculo dos participantes dos arranjos de que trata o art. 312.
 
-§ 5º Integram também a base de cálculo dos serviços de que trata o art. 312 os rendimentos auferidos em decorrência da aplicação de recursos disponíveis em contas de pagamento, conforme a regulamentação do Banco Central do Brasil e do Conselho Monetário Nacional, deduzidos os valores de rendimentos pagos em favor dos titulares dessas contas.
+~~§ 5º Integram também a base de cálculo dos serviços de que trata o art. 312 os rendimentos auferidos em decorrência da aplicação de recursos disponíveis em contas de pagamento, conforme a regulamentação do Banco Central do Brasil e do Conselho Monetário Nacional, deduzidos os valores de rendimentos pagos em favor dos titulares dessas contas.~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
 § 6º O disposto no § 3º não implica o reconhecimento de existência de relação de contratação ou subcontratação entre o instituidor do arranjo e outros participantes, ou inclusão dos valores repassados a outros participantes ou ao instituidor na base de cálculo dos tributos que serão extintos conforme previsto na Emenda Constitucional nº 132, de 20 de dezembro de 2023.
+
+§ 7º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I, observados os seguintes prazos em relação ao envio dos eventos periódicos transacionais: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - fornecimentos ocorridos do dia primeiro ao dia cinco de cada mês, até o dia dez do mesmo mês; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - fornecimentos ocorridos do dia seis ao dia dez de cada mês, até o dia quinze do mesmo mês; (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - fornecimentos ocorridos do dia onze ao dia quinze de cada mês, até o dia vinte do mesmo mês; (Incluído pelo Decreto nº 13.194, de 2026)
+
+IV - fornecimentos ocorridos do dia dezesseis ao dia vinte de cada mês, até o dia vinte e cinco do mesmo mês; (Incluído pelo Decreto nº 13.194, de 2026)
+
+V - fornecimentos ocorridos do dia vinte e um ao dia vinte e cinco de cada mês, até o quinto dia, contado a partir do dia vinte e cinco do mesmo mês; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+VI - fornecimentos ocorridos do dia vinte e seis ao último dia de cada mês, até o dia cinco do mês subsequente. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 8º Ato conjunto da RFB e do CGIBS disciplinará os procedimentos a serem adotados na hipótese de impossibilidade técnica de recepção e processamento dos eventos nos prazos previstos no § 7º. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 311. O credenciado será considerado como o tomador dos serviços de arranjos de pagamento relacionados ao credenciamento, captura, processamento e liquidação de transações de pagamento. (Art. 215 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 Art. 312. O destinatário do serviço será considerado como o tomador dos serviços no caso dos arranjos de pagamento que não estejam previstos no art. 311. (Art. 216 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+
+§ 1º A CBS incide sobre os rendimentos auferidos em decorrência da aplicação de recursos disponíveis em contas de pagamento, conforme a regulamentação do Banco Central do Brasil e do Conselho Monetário Nacional, deduzidos os valores de rendimentos pagos em favor dos titulares dessas contas. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Relativamente aos serviços de que trata o § 1º, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 312-A. O vencimento dos débitos de CBS relativos aos fornecimentos de serviços de arranjos de pagamento de que trata o art. 311 será: (Art. 218-A da Lei Complementar nº 214, de 16 de janeiro de 2025) (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - relativamente aos fornecimentos em que o fornecedor atue na condição de instituidor do arranjo de pagamento: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) o primeiro dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo dia; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) o primeiro dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo primeiro dia; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - relativamente aos fornecimentos em que o fornecedor atue na condição de emissor do instrumento de pagamento: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) o segundo dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo quinto dia; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) o segundo dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo sexto dia; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - relativamente aos fornecimentos em que o fornecedor atue na condição de credenciadora que não mantenha relação contratual direta com o credenciado: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) o terceiro dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo quinto dia; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) o terceiro dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo sexto dia. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 1º As datas de vencimento previstas neste artigo não se aplicam aos débitos de CBS relativos aos serviços prestados na condição de credenciadora ou de subcredenciadora que mantenha relação contratual direta com o credenciado, aos quais se aplica o prazo previsto no art. 45. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º A aferição de dia útil a que se refere este artigo será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais, distritais e municipais, bem como os dias sem expediente bancário. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 312-B. O instituidor do arranjo de pagamento e os participantes que iniciem o fluxo financeiro para outro participante poderão efetuar antecipadamente o pagamento de seus próprios débitos de CBS relativos à operação de fornecimento de serviços de arranjos de pagamento de que trata o art. 311, antes do respectivo prazo de recolhimento previsto no art. 312-A. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 1º O pagamento de que trata o caput deste artigo será vinculado à operação indicada pelo fornecedor, observado o disposto no art. 36, § 3º. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º O disposto no § 1º deste artigo não se aplica ao pagamento efetuado na data de vencimento prevista no art. 312-A ou após essa data. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 313. O credenciado ou outro destinatário de arranjo que for contribuinte da CBS sujeito ao regime regular poderá apropriar créditos da CBS calculados com base nos valores brutos de remuneração devidos à credenciadora ou a outro participante do arranjo, pelos mesmos valores da CBS pagos pelos participantes do arranjo de pagamentos incidentes sobre as operações. (Art. 218 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5074,29 +5410,127 @@ Art. 314. A liquidação antecipada de recebíveis de arranjos de pagamento ser�
 
 § 5º A alíquota da CBS incidente sobre as operações de que trata o caput será igual à alíquota aplicada aos demais serviços de arranjos de pagamento.
 
-§ 6º O tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento que for contribuinte da CBS sujeito ao regime regular poderá creditar-se da CBS nessas operações, em relação à parcela do desconto aplicado, no momento da liquidação antecipada, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação.
+~~§ 6º O tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento que for contribuinte da CBS sujeito ao regime regular poderá creditar-se da CBS nessas operações, em relação à parcela do desconto aplicado, no momento da liquidação antecipada, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação.~~
+
+§ 6º O tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento que for contribuinte da CBS sujeito ao regime regular poderá creditar-se da CBS nessas operações, em relação à parcela do desconto aplicado, sem CBS e IBS inclusos, no momento da liquidação antecipada, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 7º O disposto neste artigo aplica-se também ao FIDC e aos demais fundos de investimentos que liquidem antecipadamente recebíveis de arranjos de pagamento, que serão considerados contribuintes da CBS caso não sejam classificados como entidades de investimento, de acordo com o disposto no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e em sua regulamentação.
 
 § 8º Não ficam sujeitos à incidência da CBS os cotistas dos fundos a que se refere o § 7º.
 
+§ 9º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 10. A taxa de DI futuro a ser utilizada nos termos dos § 1º e § 6º corresponderá ao preço de fechamento divulgado para o dia útil imediatamente anterior à liquidação antecipada do recebível por entidade administradora do mercado de bolsa em que esses contratos são negociados. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 11. Na hipótese de creditamento de que trata o § 6º: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - aplicam-se as mesmas regras previstas no art. 291; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - será utilizada a taxa de juros correspondente ao contrato de DI futuro cujo vencimento seja o mais próximo da data de vencimento do recebível, aplicando-se, no caso de haver dois vencimentos equidistantes, a maior taxa de juros entre as duas; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - nas hipóteses em que o valor da parcela do desconto aplicado for fixado em contrato com CBS e IBS inclusos, o valor da diferença de que trata o § 6º deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS = [(Desconto – Curva DI futura) / (1 + aliq CBS + aliq IBS)] x aliq CBS (Incluído pelo Decreto nº 13.194, de 2026)
+
+Considerando-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+Cred CBS - crédito de CBS a ser apropriado pelo tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Desconto - valor da parcela do desconto aplicado, com CBS e IBS inclusos; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Curva DI futura - valor correspondente ao desconto que seria aplicável conforme a curva de juros futuros da taxa DI, observado o disposto no inciso II; (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq CBS - alíquota da CBS aplicável às operações de liquidação antecipada de recebíveis de arranjos de pagamento, expressa em percentual; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+Aliq IBS - alíquota do IBS aplicável às operações de liquidação antecipada de recebíveis de arranjos de pagamento, expressa em percentual. (Incluído pelo Decreto nº 13.194, de 2026)
+
 #### Seção X — Dos programas de fidelização
 
-Art. 315. A administração de programas de fidelização será tributada na forma deste artigo, hipótese em que: (Art. 219-A da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~Art. 315. A administração de programas de fidelização será tributada na forma deste artigo, hipótese em que: (Art. 219-A da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
 
-I - a base de cálculo da CBS corresponderá, a cada período de apuração, ao valor dos pontos emitidos, deduzidos os valores pagos no resgate dos pontos e os ressarcidos por pontos não utilizados computados como receita; e
+Art. 315. As operações de administração de programas de fidelização de que trata o art. 269, caput, inciso IX, ficam sujeitas à incidência da CBS de acordo com o regime específico disposto nesta Seção. (Art. 219-A da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
-II - o adquirente dos pontos não terá direito ao crédito de CBS.
+~~I - a base de cálculo da CBS corresponderá, a cada período de apuração, ao valor dos pontos emitidos, deduzidos os valores pagos no resgate dos pontos e os ressarcidos por pontos não utilizados computados como receita; e~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
-§ 1º O regime específico de que trata este artigo aplica-se inclusive aos programas de fidelidade próprios em que os pontos sejam utilizados como contraprestação no fornecimento de bens e serviços pelo próprio emissor dos pontos, hipótese em que os pontos utilizados como contraprestação serão deduzidos da base de cálculo tendo por base o valor considerado na fixação da base de cálculo da CBS na operação, nos termos do art. 14, caput, inciso III.
+~~II - o adquirente dos pontos não terá direito ao crédito de CBS.~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
-§ 2º O contribuinte sujeito ao regime específico de que trata este artigo deverá apresentar as informações necessárias para a aferição e para a distribuição do produto da arrecadação da CBS, mediante entrega da DeRE, referida no Capítulo II do Título II deste Livro, nos termos de disciplina estabelecida por ato conjunto da RFB e do CGIBS.
+~~§ 1º O regime específico de que trata este artigo aplica-se inclusive aos programas de fidelidade próprios em que os pontos sejam utilizados como contraprestação no fornecimento de bens e serviços pelo próprio emissor dos pontos, hipótese em que os pontos utilizados como contraprestação serão deduzidos da base de cálculo tendo por base o valor considerado na fixação da base de cálculo da CBS na operação, nos termos do art. 14, caput, inciso III.~~
+
+§ 1º O regime específico aplica-se exclusivamente aos programas de fidelização, próprios ou de coalizão, nos quais haja a emissão onerosa de pontos. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 2º O contribuinte sujeito ao regime específico de que trata este artigo deverá apresentar as informações necessárias para a aferição e para a distribuição do produto da arrecadação da CBS, mediante entrega da DeRE, referida no Capítulo II do Título II deste Livro, nos termos de disciplina estabelecida por ato conjunto da RFB e do CGIBS.~~
+
+§ 2º Na hipótese de emissão e utilização de pontos concedidos de forma não onerosa pelo próprio fornecedor, aplicar-se-á o disposto no art. 13, § 3º. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+Art. 315-A. Para fins desta Seção, considera-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - ponto - unidade de valor mensurável, independentemente da nomenclatura ou forma de apresentação utilizada, ou qualquer outro direito obtido para fruição de benefícios futuros, tais como aquisição de bens ou serviços ou recebimento de descontos, por participante em decorrência da adesão e participação em programas de fidelização; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - programa próprio - programa de fidelização em que o emissor concede pontos, vinculando-os à aquisição de bens ou serviços ou à fruição de descontos ou quaisquer outros benefícios perante o próprio emissor, sem participação de terceiros; (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - programa de coalizão - programa de fidelização em que dois ou mais fornecedores integram sistema comum de acúmulo e resgate de pontos, possibilitando o uso cruzado de pontos em diferentes empresas; (Incluído pelo Decreto nº 13.194, de 2026)
+
+IV - parceiro de acúmulo - fornecedor que adquire pontos da empresa administradora e os concede aos participantes do programa de fidelização, com base no valor gasto ou em ações específicas, conforme regras contratuais definidas no programa de coalizão; (Incluído pelo Decreto nº 13.194, de 2026)
+
+V - parceiro de resgate - fornecedor que aceita pontos como forma total ou parcial de contraprestação por bens ou serviços ou quaisquer outros benefícios fornecidos; (Incluído pelo Decreto nº 13.194, de 2026)
+
+VI - participante - aquele cadastrado no programa de fidelização que recebe ou adquire pontos, podendo posteriormente resgatá-los em troca de bens ou serviços ou quaisquer outros benefícios de acordo com as regras específicas do programa; (Incluído pelo Decreto nº 13.194, de 2026)
+
+VII - pontos onerosos - pontos atribuídos mediante pagamento pelo participante ou por pessoa jurídica parceira, seja por meio da aquisição direta dos pontos ou indiretamente, por meio de assinaturas, tarifas, taxas ou outras contraprestações ou condições, inclusive para renovação ou reativação de pontos expirados; e
+
+VIII - pontos não onerosos - pontos que são atribuídos como benefício gratuito, vinculado a promoções, bonificações, ou a uma transação principal, como a aquisição de um bem ou serviço. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 315-B. A base de cálculo da CBS corresponderá, em cada período de aferição, em regime de caixa, ao valor total dos pontos emitidos de modo oneroso, deduzidos os valores: (Art. 219-A, caput, inciso I, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - pagos aos parceiros de resgate pelos pontos utilizados, ainda que emitidos de modo não oneroso; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - ressarcidos em decorrência da não utilização dos pontos que já tenham sido computados como receita. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 1º Pontos não onerosos não ensejam as deduções de base de cálculo previstas no caput quando ressarcidos em decorrência de sua não utilização. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º A transferência ou troca de pontos entre administradoras de programas distintos será considerada: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - resgate, nos termos do inciso I do caput, para a pessoa jurídica que transfere os pontos; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - emissão para a pessoa jurídica que receber os pontos. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 4º O adquirente dos pontos não terá direito a crédito de CBS. (Art. 219-A, caput, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 315-C. Os fornecedores responsáveis por programas de coalizão deverão manter, pelo prazo decadencial, controles individualizados por parceiro de acúmulo, por parceiro de resgate e por participante, ou por outra administradora, contendo, por período de aferição: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - quantidade e valor de pontos emitidos de modo oneroso; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - quantidade de pontos emitidos de modo não oneroso; (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - quantidade e valor de pontos onerosos cancelados; (Incluído pelo Decreto nº 13.194, de 2026)
+
+IV - quantidade de pontos não onerosos cancelados; (Incluído pelo Decreto nº 13.194, de 2026)
+
+V - quantidade e valor de pontos resgatados que foram emitidos de modo oneroso; (Incluído pelo Decreto nº 13.194, de 2026)
+
+VI - quantidade de pontos resgatados que foram emitidos de modo não oneroso; (Incluído pelo Decreto nº 13.194, de 2026)
+
+VII - quantidade e valor dos pontos onerosos ressarcidos e não utilizados, computados como receita; (Incluído pelo Decreto nº 13.194, de 2026)
+
+VIII - quantidade e valor dos pontos expirados que foram emitidos de modo oneroso, não englobados nos incisos I a VII; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+IX - quantidade de pontos expirados que foram emitidos de modo não oneroso. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 315-D. Nos programas próprios, em que os pontos sejam utilizados como contraprestação no fornecimento de bens ou serviços pelo próprio emissor dos pontos, o emissor deverá manter controle individualizado, por cliente, dos pontos emitidos, onerosos e não onerosos, resgatados e expirados, por período de aferição. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção XI — Das atividades de entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais
 
-Art. 316. As atividades das entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o art. 269, caput, inciso X, ficam sujeitas à incidência da CBS sobre o valor da operação de fornecimento de serviços, pelas alíquotas previstas no art. 480. (Art. 220 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~Art. 316. As atividades das entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o art. 269, caput, inciso X, ficam sujeitas à incidência da CBS sobre o valor da operação de fornecimento de serviços, pelas alíquotas previstas no art. 480. (Art. 220 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
 
-Parágrafo único. Nos casos em que as entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais realizarem outras atividades previstas nos incisos do art. 269, tais serviços ficam sujeitos à incidência da CBS nos termos desta Seção.
+Art. 316. As atividades próprias das entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o art. 269, caput, inciso X, ficam sujeitas à incidência da CBS sobre o valor da operação de fornecimento de serviços. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~Parágrafo único. Nos casos em que as entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais realizarem outras atividades previstas nos incisos do art. 269, tais serviços ficam sujeitos à incidência da CBS nos termos desta Seção.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+§ 1º Relativamente às atividades de que trata o caput deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Nos casos em que as entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais realizarem outras atividades previstas no art. 269, caput, incisos I a XVII, tais fornecimentos ficam sujeitos à incidência da CBS nos termos da Seção correspondente deste Capítulo. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 317. O contribuinte da CBS sujeito ao regime regular que adquirir serviços de entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o art. 269, caput, inciso X, poderá apropriar créditos desses tributos, com base nos valores pagos pelo fornecedor. (Art. 221 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5130,15 +5564,19 @@ e) as parcelas dos prêmios destinadas à constituição de provisões ou reserv
 
 § 3º Integra a base de cálculo de que trata o inciso II, alínea “e”, do caput a parcela da reversão das provisões ou reservas técnicas que for retida pela entidade como receita própria.
 
-§ 4º Para fins do disposto no inciso I, alínea “b”, do caput, considera-se ativo financeiro garantidor aquele cujo valor esteja consignado em conta individualizada, própria para o registro ou depósito de ativos garantidores de provisões técnicas, junto ao órgão regulamentador do mercado de seguros, responsável por conceder ou cancelar a autorização para livre movimentação dos ativos nele registrados ou depositados.
+~~§ 4º Para fins do disposto no inciso I, alínea “b”, do caput, considera-se ativo financeiro garantidor aquele cujo valor esteja consignado em conta individualizada, própria para o registro ou depósito de ativos garantidores de provisões técnicas, junto ao órgão regulamentador do mercado de seguros, responsável por conceder ou cancelar a autorização para livre movimentação dos ativos nele registrados ou depositados.~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
 § 5º Para efeitos do disposto no inciso I, alínea “b”, do caput:
 
-I - o valor total das receitas financeiras relativas aos ativos financeiros garantidores de provisões técnicas será integralmente tributado no período de aferição em que houver liquidação ou resgate;
+~~I - o valor total das receitas financeiras relativas aos ativos financeiros garantidores de provisões técnicas será integralmente tributado no período de aferição em que houver liquidação ou resgate;~~
+
+I - o valor total das receitas financeiras auferidas em períodos em que os correspondentes ativos financeiros ficaram registrados como garantidores de provisões técnicas nos termos definidos em ato conjunto da RFB e do CGIBS será integralmente tributado no período de aferição em que houver a sua liquidação ou resgate, observado o disposto no referido ato conjunto; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - considera-se como resgate parcial do ativo garantidor o recebimento de rendimentos periódicos; e
 
-III - consideram-se somente as receitas financeiras recebidas a partir de 1º de janeiro de 2027, até que ocorra a liquidação ou resgate do título.
+~~III - consideram-se somente as receitas financeiras recebidas a partir de 1º de janeiro de 2027, até que ocorra a liquidação ou resgate do título.~~
+
+III - consideram-se somente as receitas financeiras auferidas a partir de 1º de janeiro de 2027, até que ocorra a liquidação ou resgate do título. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 6º Para fins do disposto no inciso II, alínea “a”, do caput:
 
@@ -5148,13 +5586,25 @@ II - somente serão dedutíveis da base de cálculo da CBS os valores correspond
 
 III - as deduções abrangem pagamentos parciais ou integrais de indenizações, desde que vinculados a sinistros efetivamente pagos e reconhecidos nos termos da legislação securitária vigente.
 
-§ 7º Nas hipóteses em que o adquirente do seguro for contribuinte do regime regular da CBS, a dedução de que trata o inciso II, alínea “c”, do caput fica condicionada à individualização do destinatário na DeRE da seguradora.
+IV - as despesas com indenizações relativas a seguros de uso ou consumo pessoal ou que, por outra razão identificável no momento da celebração do contrato, não permitam a apropriação de créditos, nos termos do § 1º, não são consideradas referentes a segurados contribuintes da CBS sujeitos ao regime regular, sendo passíveis de dedução da base de cálculo. (Incluído pelo Decreto nº 13.194, de 2026)
 
-§ 8º Na impossibilidade de individualização de que trata o § 7º, a seguradora poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo.
+~~§ 7º Nas hipóteses em que o adquirente do seguro for contribuinte do regime regular da CBS, a dedução de que trata o inciso II, alínea “c”, do caput fica condicionada à individualização do destinatário na DeRE da seguradora.~~
+
+§ 7º Nas hipóteses em que o adquirente do seguro for contribuinte do regime regular da CBS e fizer jus à apropriação de créditos, nos termos do § 1º, a dedução de que trata o inciso II, alínea “c”, do caput, fica condicionada à individualização do destinatário na DeRE enviada pela seguradora. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 8º Na impossibilidade de individualização de que trata o § 7º, a seguradora poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo.~~
+
+§ 8º Na impossibilidade de individualização de que trata o § 7º em conformidade com as previsões contratuais, a seguradora poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 9º Nas operações de cosseguro, os valores recuperados a título de sinistro deverão ser apropriados, para fins de aferição da base de cálculo da CBS, exclusivamente na proporção do risco efetivamente assumido por cada seguradora, independentemente de sua atuação como líder ou cosseguradora aceita.
 
 § 10. A dedução prevista no inciso II, alínea “e”, do caput será realizada em base agregada, considerando o conjunto das provisões e dos prêmios recebidos relativos à carteira de seguros resgatáveis da sociedade seguradora.
+
+§ 11. Relativamente aos serviços de que trata este artigo, aplica-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - o disposto no art. 145-A, parágrafo único, inciso I, quando o segurado for contribuinte do regime regular e fizer jus à apropriação de créditos nos termos do § 1º deste artigo; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - o disposto no art. 145-A, parágrafo único, inciso II, nos demais casos. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 320. Para fins de determinação da base de cálculo, na previdência complementar, aberta e fechada, de que trata o art. 269, caput, inciso XIII, e no seguro de pessoas com cobertura por sobrevivência: (Art. 224 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5192,6 +5642,8 @@ II - dos ativos financeiros garantidores das provisões técnicas de empresas de
 
 § 6º A dedução prevista no inciso II, alínea “a”, do caput será realizada em base agregada, considerando o conjunto das provisões e dos prêmios e contribuições recebidos relativos à carteira das entidades.
 
+§ 7º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 321. Fica vedado o crédito da CBS aos adquirentes de planos de previdência complementar, aberta e fechada, e de seguro de pessoas com cobertura por sobrevivência. (Art. 226 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 Art. 322. As operações de resseguro e retrocessão, de que trata o art. 269, caput, inciso XII, ficam sujeitas à alíquota zero, inclusive quando os prêmios de resseguro e retrocessão forem cedidos ao exterior. (Art. 223, § 4º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
@@ -5220,9 +5672,9 @@ c) os valores pagos por serviços de intermediação de capitalização de que t
 
 § 4º Também não integram a base de cálculo de que trata este artigo os demais rendimentos de aplicações financeiras, não referidos nos § 2º e § 3º, recebidos pelas entidades que prestam as atividades previstas no caput.
 
-§ 5º Nas hipóteses em que o adquirente do título de capitalização for contribuinte do regime regular da CBS, a dedução de que o inciso II, alínea “c”, do caput fica condicionada à individualização do destinatário na DeRE da sociedade de capitalização.
+~~§ 5º Nas hipóteses em que o adquirente do título de capitalização for contribuinte do regime regular da CBS, a dedução de que o inciso II, alínea “c”, do caput fica condicionada à individualização do destinatário na DeRE da sociedade de capitalização.~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
-§ 6º Na impossibilidade de individualização de que trata o § 5º, a sociedade de capitalização poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo.
+~~§ 6º Na impossibilidade de individualização de que trata o § 5º, a sociedade de capitalização poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo.~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
 § 7º O contribuinte da CBS sujeito ao regime regular que adquira títulos de capitalização poderá apropriar créditos de CBS pelo valor dos tributos pagos sobre esse serviço, considerando a seguinte proporção:
 
@@ -5244,7 +5696,11 @@ II - no caso de prescrição, a baixa formal da obrigação e do reconhecimento 
 
 § 12. Nas modalidades de capitalização filantropia premiável ou capitalização incentivo, a base de cálculo da CBS será apurada conforme as regras previstas neste artigo, independentemente da cessão, total ou parcial, do direito ao valor de resgate da quota de capitalização à entidade beneficente ou do direito ao valor de sorteio, respectivamente.
 
-Art. 324. As sociedades seguradoras, resseguradoras, entidades abertas e fechadas de previdência complementar e sociedades de capitalização deverão apresentar, mediante entrega da DeRE, referida no Capítulo II do Título II deste Livro, no mínimo, as seguintes informações: (Art. 227 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+§ 13. Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~Art. 324. As sociedades seguradoras, resseguradoras, entidades abertas e fechadas de previdência complementar e sociedades de capitalização deverão apresentar, mediante entrega da DeRE, referida no Capítulo II do Título II deste Livro, no mínimo, as seguintes informações: (Art. 227 da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
+
+Art. 324. As sociedades seguradoras, resseguradoras, entidades abertas e fechadas de previdência complementar e sociedades de capitalização deverão apresentar, mediante o registro de eventos periódicos transacionais na DeRE, no mínimo, as seguintes informações: (Art. 227 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
 
 I - as sociedades seguradoras e resseguradoras, a identificação dos segurados ou, caso os segurados não sejam identificados na contratação do seguro, os estipulantes e os valores dos prêmios pagos por cada um;
 
@@ -5255,6 +5711,8 @@ III - as sociedades de capitalização, a identificação dos titulares, subscri
 § 1º Nas operações de cosseguro ou de seguros com apólices coletivas, a obrigação de individualização do valor do prêmio pago por cada segurado será da seguradora líder ou do estipulante, respectivamente;
 
 § 2º O disposto neste artigo aplica-se também à entidade de previdência complementar fechada a que se refere o art. 25, caput, inciso IX.
+
+§ 3º Ato conjunto da RFB e do CGIBS poderá dispensar a apresentação das informações de que trata o caput. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 325. Os serviços de intermediação de seguros, resseguros, previdência complementar e capitalização de que trata o art. 269, caput, inciso XV, ficarão sujeitos à incidência da CBS sobre o valor da operação, pela mesma alíquota aplicável aos serviços de seguros, resseguros, previdência complementar e capitalização. (Art. 228 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5270,9 +5728,17 @@ II - ficarão sujeitos à mesma alíquota da CBS aplicável aos serviços de seg
 
 § 4º Não terão direito a crédito de CBS, nos termos dos art. 62 a art. 64, o contribuinte que adquirir o serviço de intermediação de:
 
-I - seguros de pessoas, seguros de ramos de elementares e capitalização que forem considerados de uso ou consumo pessoal; e
+~~I - seguros de pessoas, seguros de ramos de elementares e capitalização que forem considerados de uso ou consumo pessoal; e~~
 
-II - previdência complementar.
+I - seguros de pessoas com cobertura por sobrevivência; (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - previdência complementar.~~
+
+II - previdência complementar; e (Redação dada pelo Decreto nº 13.194, de 2026)
+
+III - seguros de ramos elementares, de pessoas sem cobertura por sobrevivência e capitalização que forem considerados de uso ou consumo pessoal. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º Os serviços de estipulante de seguros, resseguros, previdência complementar e capitalização ficam sujeitos às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção XIII — Dos serviços de ativos virtuais
 
@@ -5301,6 +5767,38 @@ VI - outros serviços que venham a ser autorizados pelo órgão regulamentador.
 § 5º As aquisições de bens e de serviços com ativos virtuais ficam sujeitas às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro ou ao respectivo regime diferenciado ou específico aplicável ao bem ou serviço adquirido, nos termos deste Regulamento.
 
 Art. 327. O contribuinte no regime regular que adquirir serviços de ativos virtuais poderá apropriar créditos da CBS, com base nos valores pagos pelo fornecedor. (Art. 230 da Lei Complementar nº 214, de 16 de janeiro de 2025)
+
+#### Seção XIII-A
+
+(Incluído pelo Decreto nº 13.194, de 2026)
+
+Das operações de proteção patrimonial mutualista
+
+Art. 327-A. As operações de proteção patrimonial mutualista de que trata o art. 269, caput, inciso XVII, ficam sujeitas à incidência da CBS, em regime específico, à alíquota prevista no art. 479, de acordo com o disposto nesta Seção. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. A intermediação de proteção patrimonial mutualista fica sujeita às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 327-B. A base de cálculo da CBS no regime específico desta Seção é composta: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - pela totalidade das receitas advindas das operações de proteção patrimonial mutualista; e (Art. 185 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - por quaisquer outros valores que, independentemente de sua denominação, forma de cobrança, destinatário formal ou regularidade perante a legislação ou regulamentação aplicáveis, constituam, em substância, contraprestação pela operação de proteção patrimonial mutualista. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. Não constituem receitas das operações: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - as contribuições destinadas a arcar com o custo do rateio do período de referência; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - as contribuições de estabilização do rateio, inclusive os valores que, na forma da regulamentação aplicável, componham o patrimônio líquido do grupo de proteção patrimonial mutualista; (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - os rendimentos auferidos em aplicações financeiras das reservas técnicas do grupo de proteção patrimonial mutualista; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+IV - os valores provenientes de alienações de salvados, quando atribuídos ao grupo de proteção patrimonial mutualista. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 327-C. O contribuinte da CBS é a administradora de operações de proteção patrimonial mutualista. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Parágrafo único. Na hipótese do art. 327-B, caput, inciso II, é contribuinte da CBS a pessoa jurídica que auferir, em nome próprio, os valores que constituam, em substância, contraprestação pela operação de proteção patrimonial mutualista, inclusive a associação de proteção patrimonial mutualista. (Incluído pelo Decreto nº 13.194, de 2026)
+
+Art. 327-D. Nas operações de que trata esta Seção aplica-se o disposto no art. 145-A, parágrafo único, inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção XIV — Da importação de serviços financeiros
 
@@ -5354,11 +5852,13 @@ a) calcular a proporção da receita das exportações sobre a receita total com
 
 b) reverter o efeito das deduções da base de cálculo permitidas para esses serviços financeiros na mesma proporção de que trata este inciso;
 
-II - nas operações de que trata o art. 269, caput, inciso XI, reverter o efeito das deduções de base de cálculo relativas às prestações desses serviços financeiros para residentes ou domiciliados no exterior; e
+~~II - nas operações de que trata o art. 269, caput, inciso XI, reverter o efeito das deduções de base de cálculo relativas às prestações desses serviços financeiros para residentes ou domiciliados no exterior; e~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
 III - nas demais operações sujeitas ao regime específico de serviços financeiros, realizar o mesmo cálculo previsto no inciso I deste parágrafo, consideradas as receitas de operação de cada natureza, conforme o disposto neste Capítulo, e, quando aplicável, a permissão de dedução de despesas da base de cálculo das respectivas operações.
 
-§ 2º Tratando-se de deduções que correspondam à aquisição de bens ou serviços, será apropriado o crédito, no período de apuração subsequente ao da aquisição, na proporção das deduções revertidas nos termos do § 1º.
+~~§ 2º Tratando-se de deduções que correspondam à aquisição de bens ou serviços, será apropriado o crédito, no período de apuração subsequente ao da aquisição, na proporção das deduções revertidas nos termos do § 1º.~~
+
+§ 2º Tratando-se de deduções que correspondam à aquisição de bens ou serviços, será apropriado o crédito no período de apuração subsequente ao da utilização como dedução, na proporção das deduções revertidas nos termos do § 1º. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 3º Serão considerados exportados, devendo ser observadas as disposições deste artigo:
 
@@ -5380,6 +5880,8 @@ b) o art. 297, caput, inciso II, consideram-se exportações as situações em q
 
 § 6º No caso de operações realizadas nos mercados financeiro e de capitais nos termos da regulamentação do Conselho Monetário Nacional, o disposto no § 5º aplicar-se-á exclusivamente nos casos em que a informação sobre a entidade no exterior ser controlada ou investida, preponderantemente, por residentes ou domiciliados no País, seja indicada, pelo representante legal de tal entidade no exterior, no cadastro com identificação única de que trata o Capítulo I do Título II deste Livro.
 
+§ 7º Nas operações de que trata o art. 269, caput, inciso XI, não serão consideradas na composição da receita total as receitas correspondentes a segurados que sejam contribuintes do regime regular e façam jus à apropriação de créditos nos termos do art. 319, § 1º. (Incluído pelo Decreto nº 13.194, de 2026)
+
 ### CAPÍTULO III — DOS PLANOS DE ASSISTÊNCIA À SAÚDE
 
 Art. 330. Os planos de assistência à saúde ficam sujeitos a regime específico de incidência da CBS, de acordo com o disposto neste Capítulo, nos casos em que esses serviços sejam prestados por:(Art. 234 da Lei Complementar nº 214, de 16 de janeiro de 2025)
@@ -5393,6 +5895,12 @@ III - cooperativas operadoras de planos de saúde;
 IV - cooperativas de seguro saúde; e
 
 V - demais operadoras de planos de assistência à saúde.
+
+Parágrafo único. Relativamente aos serviços de que trata este Capítulo, aplica-se: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - o disposto no art. 145-A, parágrafo único, inciso I, para os contribuintes de que trata o inciso II do caput deste artigo; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - o disposto no art. 145-A, parágrafo único, inciso II, para os demais casos. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 331. O período de aferição da CBS no regime específico de planos de assistência à saúde será mensal. (Art. 300 da Lei Complementar nº 214, de 16 de janeiro de 2025).
 
@@ -5476,7 +5984,17 @@ Parágrafo único. A dedução de que trata o caput poderá ser feita no prazo d
 
 Art. 334. Os contribuintes sujeitos ao regime específico de planos de assistência à saúde poderão apropriar e utilizar o crédito de CBS sobre as suas aquisições de bens e serviços, obedecido o disposto nos art. 47 a art. 61, salvo quando houver previsão de dedução da base de cálculo relativa ao bem e serviço adquirido. (Art. 302 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-Parágrafo único. A apuração da CBS no regime específico de que trata o caput não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.
+~~Parágrafo único. A apuração da CBS no regime específico de que trata o caput não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+§ 1º A apuração da CBS no regime específico de que trata o caput não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo, nos termos previstos neste artigo. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto no caput ou no § 2º: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 335. Fica vedada a apropriação de crédito de CBS sobre os valores que forem deduzidos da base de cálculo da CBS no regime específico, assim como a dedução em duplicidade de qualquer valor. (Art. 303 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5588,9 +6106,9 @@ Art. 347. Os concursos de prognósticos, em meio físico ou virtual, compreendid
 
 I - apostas de quota fixa - aquelas em que o apostador conhece, no momento de sua efetivação, o fator de multiplicação do valor apostado que define o valor que será recebido em caso de premiação;
 
-II - apostas de turfe - modalidades de jogos efetuadas sobre corridas de cavalos, compreendendo-se os sweepstakes, concursos, jogos lotéricos, remates ou leilões de apostas;
+II - apostas de turfe - as modalidades de jogos efetuadas sobre corridas de cavalos, compreendendo-se os sweepstakes, concursos, jogos lotéricos, remates ou leilões de apostas;
 
-III - fantasy sports - jogos online em que os participantes escalam equipes imaginárias ou virtuais de jogadores reais de um esporte profissional, respeitados os seguintes requisitos:
+III - fantasy sports - os jogos online em que os participantes escalam equipes imaginárias ou virtuais de jogadores reais de um esporte profissional, respeitados os seguintes requisitos:
 
 a) as equipes virtuais sejam formadas de, no mínimo, duas pessoas reais, e o desempenho dessas equipes dependa de conhecimento, análise estatística, estratégia e habilidades dos jogadores do fantasy sport;
 
@@ -5660,7 +6178,17 @@ Art. 350. Fica vedada a apropriação de crédito de CBS sobre os valores que fo
 
 Art. 351. Os contribuintes sujeitos ao regime específico de concursos de prognósticos poderão apropriar e utilizar o crédito de CBS sobre as suas aquisições de bens e serviços, obedecido o disposto nos art. 47 a art. 61 e art. 350. (Art. 302 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-Parágrafo único. A apuração da CBS no regime específico de concursos de prognósticos não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.
+~~Parágrafo único. A apuração da CBS no regime específico de concursos de prognósticos não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+§ 1º A apuração da CBS no regime específico de concursos de prognósticos não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo, nos termos previstos neste artigo. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto no caput ou no § 2º: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 352. As operações, importações e exportações com bens e serviços das entidades de que trata este Capítulo não decorrentes das atividades de concursos de prognósticos devem se submeter às normas do regime geral ou do respectivo regime da CBS a elas aplicável. (Art. 304 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5683,6 +6211,8 @@ V - do valor das premiações pagas;
 VI - dos valores das destinações obrigatórias por lei a órgão ou fundo público e aos demais beneficiários; e
 
 VII - dos valores de apostas efetuadas e premiações pagas provenientes de operações de exportação.
+
+Parágrafo único. Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 356. Caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de prognósticos de que trata este Capítulo para apostadores residentes ou domiciliados no País. (Art. 249 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5742,13 +6272,21 @@ II - a permissão de uso e o direito de passagem.
 
 § 3º A CBS não incide nas seguintes hipóteses:
 
-I - nas operações de permuta entre bens imóveis, exceto sobre a torna, que será tributada nos termos deste Capítulo;
+~~I - nas operações de permuta entre bens imóveis, exceto sobre a torna, que será tributada nos termos deste Capítulo;~~
+
+I - nas operações de permuta entre bens imóveis, exceto sobre a torna, que será tributada nos termos do § 4º; (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - na constituição ou transmissão de direitos reais de garantia; e
 
 III - nas operações previstas neste artigo, quando realizadas por organizações gestoras de fundo patrimonial, constituídas nos termos da Lei nº 13.800, de 4 de janeiro de 2019, para fins de investimento do fundo patrimonial.
 
-§ 4º Nas operações de permuta, qualquer contraprestação diferente de imóvel e dinheiro estará sujeita à tributação pelo regime regular.
+~~§ 4º Nas operações de permuta, qualquer contraprestação diferente de imóvel e dinheiro estará sujeita à tributação pelo regime regular.~~
+
+§ 4º Nas operações de permuta entre bens imóveis com torna, a parcela da alienação imobiliária correspondente: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+I - à torna recebida em dinheiro ou em bens ou serviços, exceto bens imóveis, será tributada conforme o regime específico de bens imóveis previsto neste Capítulo; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - à torna paga mediante fornecimento de bens ou serviços, exceto bens imóveis, constitui operação autônoma, sujeita às regras de incidência da CBS aplicáveis ao fornecimento. (Incluído pelo Decreto nº 13.194, de 2026)
 
 § 5º Na hipótese de que trata o inciso I do § 3º, o valor permutado não será considerado no valor da operação para o cálculo do redutor de ajuste de que tratam os art. 369 a art. 375. (Art. 252, § 3º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5780,9 +6318,39 @@ c) se houver pagamento de torna por parte do não contribuinte do regime regular
 
 § 12. Na alienação de imóveis que tenham sido objeto de garantia constituída em favor de credor sujeito ao regime específico deste Capítulo, cuja propriedade tenha sido por ele consolidada ou a ele transmitida em pagamento ou amortização da dívida, deverá ser observado o disposto no art. 294.
 
-§ 13. Para fins do inciso V do caput, considera-se serviço de construção civil a execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica, bem como a demolição, reparação, conservação, reforma de edifícios, estradas, pontes, portos e congêneres, inclusive instalação e montagem de bens que se incorporem a bens imóveis.
+§ 12-A. Para fins do disposto no inciso IV do caput, compreende-se como administração de bem imóvel a prestação de serviço de: (Incluído pelo Decreto nº 13.194, de 2026)
 
-§ 14. Não será considerado serviço de construção civil o fornecimento de bens materiais utilizados na obra, sem a prestação conjunta do serviço definido no § 13, ainda que entregues no local da obra.
+I - gestão predial; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - gestão de condomínio edilício pelo próprio condomínio, na hipótese do art. 25, § 4º, ou por terceiro; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - gestão de locações ou de outras formas de cessão ou permissão de uso a qualquer título. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~§ 13. Para fins do inciso V do caput, considera-se serviço de construção civil a execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica, bem como a demolição, reparação, conservação, reforma de edifícios, estradas, pontes, portos e congêneres, inclusive instalação e montagem de bens que se incorporem a bens imóveis.~~
+
+§ 13. Para fins do inciso V do caput, considera-se serviço de construção civil a execução, por administração, empreitada ou subempreitada, de: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+I - obras de edificações e de infraestruturas e quaisquer outras obras de engenharia civil, hidráulica ou elétrica, incluindo as seguintes atividades, desde que vinculadas fisicamente à execução das referidas obras: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) preparação do terreno, montagem do canteiro da obra, escavação, movimentação de terras, fundação, terraplanagem, escoramento, pavimentação e drenagem; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) instalação e montagem, no local da obra, de bens que se incorporam ao imóvel de forma permanente; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - ampliação, demolição, reparação e reforma das edificações e das infraestruturas a que se refere o inciso I. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~§ 14. Não será considerado serviço de construção civil o fornecimento de bens materiais utilizados na obra, sem a prestação conjunta do serviço definido no § 13, ainda que entregues no local da obra.~~
+
+§ 14. Não se considera serviço de construção civil para os fins do § 13: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+I - o fornecimento isolado de bens materiais empregados na obra, ainda que entregues no local do imóvel, sem a prestação conjunta do serviço de construção civil pelo mesmo fornecedor; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - o fornecimento de bens materiais em conjunto com serviço de construção civil, ainda que entregues no local do imóvel, que não forem incorporados definitivamente ao imóvel. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 15. Para fins dos § 13 e § 14, consideram-se incorporados definitivamente ao imóvel aqueles bens materiais que: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - sejam consumidos ou exauridos integralmente no curso de execução da obra; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - não sejam passíveis de separação sem prejuízo à funcionalidade ou integridade da construção. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 361. As operações de locação, cessão onerosa ou arrendamento de bem imóvel residencial por contribuinte sujeito ao regime regular da CBS, por período não superior a noventa dias ininterruptos, serão tributadas nos termos do art. 410 e deverão ser incluídas nos limites de que trata o art. 382, caput, inciso I, e § 1º, inciso III . (Art. 253 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -5824,7 +6392,19 @@ I - na locação, cessão onerosa ou arrendamento de bem imóvel, no momento do 
 
 II - no serviço de administração e intermediação de bem imóvel, no término do fornecimento.
 
-§ 4º Para fins do disposto no inciso V do caput, considera-se ocorrido o fato gerador no momento previsto no art. 11, § 3º.
+~~§ 4º Para fins do disposto no inciso V do caput, considera-se ocorrido o fato gerador no momento previsto no art. 11, § 3º.~~
+
+§ 4º Para fins do disposto no inciso V do caput, considera-se ocorrido o fato gerador: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+I - na hipótese de fornecimento para administração pública direta, autarquias e fundações públicas, no momento previsto no art. 11, § 2º; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - nas demais hipóteses, no momento previsto no art. 11, § 3º. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º Aplica-se o disposto no art. 11, § 5º, ao pagamento, integral ou parcial, anterior ao fornecimento, inclusive às arras ou sinal, ainda que vigente a condição suspensiva de que trata o inciso III do § 1º deste artigo. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 6º O mero recebimento de valores a título de garantia contratual sob a modalidade de caução não está sujeito à incidência da CBS. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 7º Na hipótese do § 6º, considera-se ocorrido o fato gerador apenas no momento e na proporção em que os valores da caução forem revertidos em favor do caucionado. (Incluído pelo Decreto nº 13.194, de 2026)
 
 #### Seção III — Da base de cálculo
 
@@ -5978,7 +6558,7 @@ Art. 370. O valor do redutor de ajuste é composto: (Art. 257, § 2º, da Lei Co
 
 I - por seu valor inicial, nos termos do art. 375, caput; e
 
-II - pelos valores dispostos do art. 375, § 6º.
+II - pelos valores dispostos no art. 375, § 6º.
 
 Parágrafo único. Os valores de que tratam os incisos I e II do caput serão corrigidos pelo IPCA ou por outro índice que vier a substituí-lo, da data de sua constituição até a data em que é devida a CBS incidente na alienação do bem imóvel.
 
@@ -5992,11 +6572,15 @@ Art. 372. Na fusão, remembramento ou unificação de bens imóveis, o valor do 
 
 Art. 373. Na divisão de bens imóveis, inclusive mediante subdivisão, desmembramento, parcelamento, o valor do redutor de ajuste dos imóveis resultantes da divisão deverá ser igual ao valor do redutor de ajuste do imóvel dividido, observados os seguintes critérios: (Art. 257, § 6º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-I - o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de seu valor de mercado, observado o disposto no art. 374; ou
+~~I - o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de seu valor de mercado, observado o disposto no art. 374; ou~~
+
+I - o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de seu valor de mercado; ou (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - caso não seja possível a identificação do valor de mercado de cada imóvel resultante da divisão, o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de sua área, observada a fração ideal.
 
-Parágrafo único. Os critérios estabelecidos neste artigo aplicam-se também à incorporação imobiliária, considerando-se como imóveis resultantes as unidades autônomas constituídas.
+~~Parágrafo único. Os critérios estabelecidos neste artigo aplicam-se também à incorporação imobiliária, considerando-se como imóveis resultantes as unidades autônomas constituídas.~~
+
+Parágrafo único. No caso de incorporação imobiliária e parcelamento de solo, ainda que identificado o valor de mercado de cada imóvel resultante da divisão, o valor do redutor de ajuste poderá ser alocado na proporção de sua área, observado o disposto no art. 374. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 Art. 374. Na atividade de loteamento realizada por meio de contrato de parceria, o redutor de ajuste será aplicado proporcionalmente à operação de cada parceiro, tomando-se por base os percentuais definidos no contrato de parceria. (Art. 257, § 7º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
@@ -6032,6 +6616,8 @@ I - até 31 de dezembro de 1979, pelo Índice de Preços ao Consumidor (IPC) da 
 
 II - entre 1º de janeiro de 1980 e 31 de dezembro de 2026, pelo IPCA ou por outro índice que vier a substituí-lo.
 
+§ 4º-A. O disposto no inciso II do caput também se aplica ao parcelamento do solo em fase de execução de obras em 31 de dezembro de 2026. (Incluído pelo Decreto nº 13.194, de 2026)
+
 § 5º Na hipótese do inciso III do caput, o valor do redutor de ajuste fica limitado ao valor de aquisição do bem imóvel pelo alienante, corrigido pelo IPCA ou por outro índice que vier a substituí-lo, caso:
 
 I - a alienação ocorra em prazo inferior a três anos, contados da data de aquisição do imóvel;
@@ -6062,17 +6648,71 @@ II - as contrapartidas estabelecidas no ato de aprovação do empreendimento reg
 
 § 10. No caso de bens imóveis adquiridos de contribuinte sujeito ao regime regular da CBS a partir de 1º de janeiro de 2027, é assegurada a manutenção do valor do redutor de ajuste, nos termos do art. 371, caput, inciso I, sem prejuízo do direito ao crédito da CBS incidente na operação.
 
-§ 11. Deverá ser utilizado valor estimado das contrapartidas para cálculo do redutor de ajuste atribuído às unidades resultantes do processo de incorporação ou parcelamento do solo, se, no início das vendas:
+~~§ 11. Deverá ser utilizado valor estimado das contrapartidas para cálculo do redutor de ajuste atribuído às unidades resultantes do processo de incorporação ou parcelamento do solo, se, no início das vendas:~~
 
-I - houver contrapartidas com previsão de entrega em data futura; ou
+~~I - houver contrapartidas com previsão de entrega em data futura; ou~~
 
-II - o pagamento ainda não tiver ocorrido.
+~~II - o pagamento ainda não tiver ocorrido.~~
 
-§ 12. Na hipótese prevista no § 11, por ocasião da emissão do “habite-se” ou do termo de verificação de obra ou de documento equivalente, a CBS incidente na alienação das unidades resultantes deverá ser recalculada e:
+§ 11. Deverá ser utilizado valor estimado para cálculo do redutor de ajuste atribuído às unidades resultantes do processo de incorporação ou parcelamento do solo, quando, no início das vendas: (Redação dada pelo Decreto nº 13.194, de 2026)
 
-I - caso o valor estimado seja superior ao valor real das contrapartidas, deverão ser recolhidas as diferenças de tributo com os devidos acréscimos legais; ou
+I - houver contrapartidas de ordem urbanística e ambiental: (Redação dada pelo Decreto nº 13.194, de 2026)
 
-II - caso o valor estimado seja inferior ao valor real das contrapartidas, o valor recolhido a maior deverá ser ressarcido, nos termos de ato conjunto da RFB e do CGIBS.
+a) com previsão de entrega em data futura; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) cujo pagamento ainda não tiver ocorrido; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - o valor de aquisição do imóvel sobre o qual está sendo realizado o empreendimento imobiliário corresponder a percentual do valor de venda das unidades imobiliárias resultantes do processo de incorporação ou parcelamento do solo. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 12. Na hipótese prevista no § 11, por ocasião da emissão do “habite-se” ou do termo de verificação de obra ou de documento equivalente, a CBS incidente na alienação das unidades resultantes deverá ser recalculada e:~~
+
+§ 12. A composição do redutor de ajuste aplicável ao empreendimento imobiliário se torna definitiva na primeira alienação de unidade imobiliária ocorrida a partir de 1º de janeiro de 2027, admitida a correção pelo IPCA de que trata o art. 370, parágrafo único. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~I - caso o valor estimado seja superior ao valor real das contrapartidas, deverão ser recolhidas as diferenças de tributo com os devidos acréscimos legais; ou~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+~~II - caso o valor estimado seja inferior ao valor real das contrapartidas, o valor recolhido a maior deverá ser ressarcido, nos termos de ato conjunto da RFB e do CGIBS.~~ (Revogado pelo Decreto nº 13.194, de 2026)
+
+Art. 375-A. Nas hipóteses previstas no art. 375, § 11, o contribuinte deverá recalcular a CBS incidente na alienação das unidades resultantes, nos termos de ato conjunto da RFB e do CGIBS, nas seguintes ocasiões: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - até o último dia útil do mês seguinte ao da conclusão da obra, caracterizada pela emissão do “habite-se”, do termo de verificação de obra ou de documento equivalente, com relação às estimativas previstas no art. 375, § 11, incisos I e II; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - anualmente, até o último dia útil do mês de dezembro de cada exercício, a partir do ano seguinte ao recálculo previsto no inciso I, com relação à estimativa prevista no art. 375, § 11, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 1º No recálculo previsto no inciso I do caput: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - a diferença de tributo deverá ser recolhida até o último dia útil do mês seguinte ao do recálculo: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) caso os valores estimados sejam superiores aos efetivamente incorridos, com relação às contrapartidas de ordem urbanística e ambiental; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja superior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - os valores recolhidos a maior poderão ser apropriados como crédito de CBS ou restituídos: (Incluído pelo Decreto nº 13.194, de 2026)
+
+a) caso o valor estimado seja inferior ao efetivamente incorrido, com relação às contrapartidas de ordem urbanística e ambiental; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja inferior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º O recálculo previsto no inciso II do caput deste artigo aplica-se à CBS incidente sobre as parcelas da alienação das unidades imobiliárias pagas após a data de conclusão da obra, até a apuração do valor efetivamente incorrido na aquisição do imóvel de que trata o art. 375, § 11, inciso II, observando-se o seguinte: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja superior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II, sobre essas parcelas, a diferença de tributo deverá ser recolhida até o último dia útil de janeiro do ano seguinte ao do recálculo anual; ou (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja inferior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II, sobre essas parcelas, o valor recolhido a maior poderá ser apropriado como crédito de CBS ou restituído. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 3º Para fins do disposto nos § 1º e § 2º, deverão ser atualizados pelo IPCA até o mês anterior ao do recálculo: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - os valores das estimativas previstas no art. 375, § 11, a partir do mês seguinte ao da formação do redutor de ajuste do qual fazem parte; (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - os gastos com bens e serviços incorridos na execução das contrapartidas, a partir do mês subsequente ao da realização do gasto; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+III - os valores decorrentes da aplicação dos percentuais do valor de venda das unidades imobiliárias, a partir do mês subsequente ao da alienação de cada unidade. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 4º O pagamento das diferenças de tributo previstas no inciso I do § 1º e no inciso I do § 2º deste artigo após a data do vencimento será efetuado com os acréscimos de que trata o art. 27, § 2º. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 5º A produção de efeitos do disposto no inciso II do § 1º e no inciso II do § 2º deste artigo fica condicionada ao cumprimento do requisito estabelecido pelo art. 38, caput, inciso II, cuja verificação pelas administrações tributárias poderá ocorrer em momento posterior. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 6º Ficam asseguradas a apropriação e a utilização dos créditos relativos aos gastos incorridos com bens e serviços adquiridos para a realização das contrapartidas ocorridos após o recálculo de que trata o inciso I do caput deste artigo, nos termos dos art. 47 a art. 64. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 7º O disposto neste artigo não afeta o redutor de ajuste aplicado às unidades imobiliárias resultantes do empreendimento. (Incluído pelo Decreto nº 13.194, de 2026)
 
 ##### Subseção IV — Do Redutor Social
 
@@ -6140,6 +6780,8 @@ II - após a conclusão da incorporação ou do parcelamento do solo, de pedido 
 
 § 6º O redutor de ajuste e, quando cabível, o redutor social aplicável a cada pagamento serão calculados proporcionalmente ao valor principal da parcela em relação ao valor total da alienação, aplicando essa proporção sobre o redutor total.
 
+§ 7º Nas operações de incorporação imobiliária e de parcelamento do solo, a CBS devida em cada pagamento será calculada mediante aplicação da alíquota vigente na data do ato de alienação, nos termos do art. 363, caput, inciso I, e § 1º. (Incluído pelo Decreto nº 13.194, de 2026)
+
 #### Seção VI — Da sujeição passiva
 
 Art. 381. São contribuintes das operações de que trata este Capítulo: (Art. 263 da Lei Complementar nº 214, de 16 de janeiro de 2025)
@@ -6190,6 +6832,8 @@ II - alienação ou cessão de direitos reais sobre bens imóveis de que trata o
 
 III - locação, cessão onerosa ou arrendamento de bem imóvel em valor que exceda em 20% (vinte por cento) o limite previsto no inciso I, alínea “a”, do caput, observada a quantidade de imóveis distintos prevista no inciso I, alínea “b”, do caput.
 
+§ 1º-A. A pessoa física que não mais preencher os requisitos para enquadramento como contribuinte da CBS, previstos no caput, retornará à condição de não contribuinte no ano-calendário seguinte. (Incluído pelo Decreto nº 13.194, de 2026)
+
 § 2º Para fins do disposto no inciso II do caput e no inciso I do § 1º, os imóveis relativos às operações devem estar no patrimônio do contribuinte há menos de cinco anos, contados da data de sua aquisição.
 
 § 3º No caso de bem imóvel recebido por meação, doação ou herança, o prazo de que trata o § 2º será contado desde a aquisição pelo cônjuge ou companheiro meeiro, pelo de cujus ou pelo doador.
@@ -6210,7 +6854,7 @@ II - seja realizada em parceria com terceiros.
 
 § 9º A fração ideal de bem comum ou em condomínio será considerada imóvel distinto para fins dos incisos I a III do caput, hipótese em que o valor da operação será proporcional à respectiva fração ideal.
 
-§ 10. Para fins do disposto § 9º e respectivo cadastramento no CIB, os cartórios registrais e notariais são obrigados a informar a fração ideal de cada coproprietário ou titular de direitos reais sobre bens imóveis, nos termos de ato conjunto da RFB e do CGIBS.
+§ 10. Para fins do disposto no § 9º e respectivo cadastramento no CIB, os cartórios registrais e notariais são obrigados a informar a fração ideal de cada coproprietário ou titular de direitos reais sobre bens imóveis, nos termos de ato conjunto da RFB e do CGIBS.
 
 Art. 383. Para os fins deste Capítulo, consideram-se bens imóveis distintos cada unidade imobiliária autônoma, edificada ou não, que permita a ocupação ou utilização privativa, com localização cartográfica própria, com ou sem designação numérica ou alfabética para efeitos de identificação e discriminação, ainda que não registrada em cartório de registro de imóveis.
 
@@ -6270,6 +6914,8 @@ II - à operação de fornecimento de bem material pela cooperativa de produçã
 
 § 3º O disposto no inciso II do § 2º não se aplica às operações com insumos agropecuários e aquícolas contempladas pelo diferimento estabelecido pelo art. 214, § 2º.
 
+§ 4º Não se aplica a anulação de crédito de que trata o inciso II do § 2º quando a operação for beneficiada com alíquota zero com fundamento em outro dispositivo. (Incluído pelo Decreto nº 13.194, de 2026)
+
 Art. 392. O regime previsto neste Capítulo não se aplica às operações:
 
 I - realizadas com não associados;
@@ -6282,7 +6928,9 @@ IV - destinadas a uso ou consumo pessoal.
 
 Art. 393. A opção pelo regime previsto neste Capítulo deverá ser formalizada nos termos de ato conjunto da RFB e do CGIBS e será irretratável para todo o ano-calendário. (Art. 271, § 3º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-§ 1º A opção de que trata o caput será formalizada no período compreendido entre o primeiro dia de setembro e o último dia do mês de outubro do ano anterior e produzirá efeitos a partir do primeiro dia do ano-calendário seguinte ao da opção, ressalvado o disposto no § 3º.
+~~§ 1º A opção de que trata o caput será formalizada no período compreendido entre o primeiro dia de setembro e o último dia do mês de outubro do ano anterior e produzirá efeitos a partir do primeiro dia do ano-calendário seguinte ao da opção, ressalvado o disposto no § 3º.~~
+
+§ 1º A opção de que trata o caput será formalizada no período compreendido entre o primeiro dia de setembro e o último dia do mês de novembro do ano anterior e produzirá efeitos a partir do primeiro dia do ano-calendário seguinte ao da opção, ressalvado o disposto no § 3º. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 2º Durante o período de opção de que trata o § 1º do caput, a cooperativa poderá:
 
@@ -6324,7 +6972,7 @@ Art. 395. Para transferência de créditos prevista no art. 394, deverá ser emi
 
 #### Seção I — Dos bares e restaurantes
 
-Art. 396. Ficam sujeitas a regime específico de incidência da CBS, de acordo com o disposto nesta Seção, as operações de fornecimento de alimentação e de bebidas não alcóolicas preparados e manipulados no próprio local do estabelecimento por: (Art. 273, da Lei Complementar nº 214, de 16 de janeiro de 2025):
+Art. 396. Ficam sujeitas a regime específico de incidência da CBS, de acordo com o disposto nesta Seção, as operações de fornecimento de alimentação e de bebidas não alcoólicas preparados e manipulados no próprio local do estabelecimento por: (Art. 273, da Lei Complementar nº 214, de 16 de janeiro de 2025))”
 
 I - bares e restaurantes, inclusive lanchonetes;
 
@@ -6362,7 +7010,7 @@ Art. 399. A base de cálculo da CBS, para efeitos desta Seção, é o valor da o
 
 § 1º Ficam excluídos da base de cálculo:
 
-I - a gorjeta incidente no fornecimento de alimentação sujeitas ao regime específico, desde que:
+I - a gorjeta incidente no fornecimento de alimentação sujeita ao regime específico, desde que:
 
 a) seja repassada integralmente ao empregado, sem prejuízo dos valores da gorjeta que forem retidos pelo empregador em virtude de determinação legal; e
 
@@ -6784,9 +7432,13 @@ VI - produtos de perfumaria ou de toucador, preparados e preparações cosmétic
 
 Art. 435. É condição para habilitação aos incentivos fiscais da Zona Franca de Manaus: (Art. 442 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-I - a inscrição específica em cadastro da Superintendência da Zona Franca de Manaus – Suframa, para a pessoa jurídica que desenvolva atividade comercial, de fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e
+~~I - a inscrição específica em cadastro da Superintendência da Zona Franca de Manaus – Suframa, para a pessoa jurídica que desenvolva atividade comercial, de fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e~~
 
-II - a inscrição específica em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, com base nos respectivos processos produtivos básicos, para pessoa jurídica que desenvolva atividade industrial incentivada.
+I - a inscrição específica ativa em cadastro da Superintendência da Zona Franca de Manaus – Suframa, para a pessoa jurídica que desenvolva atividade comercial, de fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - a inscrição específica em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, com base nos respectivos processos produtivos básicos, para pessoa jurídica que desenvolva atividade industrial incentivada.~~
+
+II - a inscrição específica ativa em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, com base nos respectivos processos produtivos básicos, para pessoa jurídica que desenvolva atividade industrial incentivada. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 1º O contribuinte que optar pela habilitação aos incentivos fiscais da Zona Franca de Manaus de que trata o caput obriga-se ao cumprimento de obrigações principais e acessórias estabelecidas neste Capítulo e no Título XI do Livro II.
 
@@ -6802,7 +7454,9 @@ II - a inscrição específica em cadastro da Suframa e aprovação de projeto t
 
 I - a inscrição específica ativa em cadastro da Suframa;
 
-II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser por ele convalidados, com as devidas adequações à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS; e
+~~II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser por ele convalidados, com as devidas adequações à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS; e~~
+
+II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser adequados à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 III - os processos produtivos básicos fixados.
 
@@ -6818,9 +7472,13 @@ IV - ocorrer o cancelamento dos incentivos fiscais atribuídos ao bem, hipótese
 
 V - for detectado que a empresa auferiu indevidamente os incentivos fiscais administrados pela autarquia, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente; ou
 
-VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
 
-§ 8º A Suframa disponibilizará, semestralmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período.
+VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 8º A Suframa disponibilizará, semestralmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período.~~
+
+§ 8º A Suframa disponibilizará, anualmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 ### CAPÍTULO II — DAS ÁREAS DE LIVRE COMÉRCIO
 
@@ -6840,9 +7498,13 @@ V - Brasiléia, com extensão a Epitaciolândia, e Cruzeiro do Sul, Estado do Ac
 
 Art. 438. É condição para habilitação aos incentivos fiscais das Áreas de Livre Comércio: (Art. 460 da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
-I - a inscrição específica em cadastro da Suframa, para a pessoa jurídica que desenvolva atividade comercial, fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e
+~~I - a inscrição específica em cadastro da Suframa, para a pessoa jurídica que desenvolva atividade comercial, fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e~~
 
-II - a inscrição específica em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa para desenvolvimento de atividade de industrialização de produtos em cuja composição final haja preponderância de matérias-primas de origem regional, provenientes dos segmentos animal, vegetal, mineral, exceto os minérios do Capítulo 26 da NCM/SH, ou agrossilvopastoril, nos termos de resolução do Conselho de Administração da Suframa, observada a legislação ambiental pertinente, para pessoa jurídica que desenvolva atividade industrial incentivada.
+I - a inscrição específica ativa em cadastro da Suframa, para a pessoa jurídica que desenvolva atividade comercial, fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~II - a inscrição específica em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa para desenvolvimento de atividade de industrialização de produtos em cuja composição final haja preponderância de matérias-primas de origem regional, provenientes dos segmentos animal, vegetal, mineral, exceto os minérios do Capítulo 26 da NCM/SH, ou agrossilvopastoril, nos termos de resolução do Conselho de Administração da Suframa, observada a legislação ambiental pertinente, para pessoa jurídica que desenvolva atividade industrial incentivada.~~
+
+II - a inscrição específica ativa em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa para desenvolvimento de atividade de industrialização de produtos em cuja composição final haja preponderância de matérias-primas de origem regional, provenientes dos segmentos animal, vegetal, mineral, exceto os minérios do Capítulo 26 da NCM/SH, ou agrossilvopastoril, nos termos de resolução do Conselho de Administração da Suframa, observada a legislação ambiental pertinente, para pessoa jurídica que desenvolva atividade industrial incentivada. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 1º O contribuinte que optar pela habilitação aos incentivos fiscais das Áreas de Livre Comércio de que trata o caput obriga-se ao cumprimento de obrigações principais e acessórias estabelecidas neste Capítulo e no Título XI do Livro II.
 
@@ -6860,7 +7522,9 @@ II - a inscrição específica em cadastro da Suframa e aprovação de projeto t
 
 I - a inscrição específica ativa em cadastro da Suframa; e
 
-II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser por ele convalidados, com as devidas adequações à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS.
+~~II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser por ele convalidados, com as devidas adequações à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS.~~
+
+II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser adequados à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 § 8º A Suframa deverá comunicar às administrações tributárias federal, estadual e municipal da respectiva área incentivada de ingresso do bem, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS, quando:
 
@@ -6874,9 +7538,13 @@ IV - ocorrer o cancelamento dos incentivos fiscais atribuídos ao bem, hipótese
 
 V - for detectado que a empresa auferiu indevidamente os incentivos fiscais administrados pela autarquia, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente; e
 
-VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
+~~VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025)~~
 
-§ 9º A Suframa disponibilizará, semestralmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período.
+VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 9º A Suframa disponibilizará, semestralmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período.~~
+
+§ 9º A Suframa disponibilizará, anualmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 ## TÍTULO VIII — DAS COMPRAS GOVERNAMENTAIS
 
@@ -7840,7 +8508,9 @@ Art. 518. De 1º de janeiro de 2027 até 31 de dezembro de 2032, farão jus a cr
 
 § 1º O crédito presumido de que trata o caput:
 
-I - tem como objetivo o incentivo à produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo; e
+~~I - tem como objetivo o incentivo à produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo; e~~
+
+I - tem como objetivo o incentivo à produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; e (Redação dada pelo Decreto nº 13.194, de 2026)
 
 II - será concedido a:
 
@@ -7850,15 +8520,31 @@ b) novos projetos, aprovados até 31 de dezembro de 2025, que ampliem ou reinici
 
 § 2º Os projetos de que trata a alínea “a” do inciso II do § 1º abrangem projetos relacionados à produção:
 
-I - de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo; e
+~~I - de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo; e~~
 
-II - de veículos tracionados por motor de combustão interna que utilizem biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; e
+~~II - de veículos tracionados por motor de combustão interna que utilizem biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; e~~
 
-III - de partes, peças, componentes, conjuntos e subconjuntos – acabados e semiacabados – e pneumáticos, utilizados na produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo.
+~~III - de partes, peças, componentes, conjuntos e subconjuntos – acabados e semiacabados – e pneumáticos, utilizados na produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou simultaneamente com combustíveis derivados de petróleo.~~
 
-§ 3º A pessoa jurídica habilitada ao regime de que trata o caput deverá:
+I - de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; (Redação dada pelo Decreto nº 13.194, de 2026)
 
-I - iniciar a produção de veículos até 1º de janeiro de 2028, no estabelecimento incentivado; e
+II - de veículos tracionados por motor de combustão interna que utilizem biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; (Redação dada pelo Decreto nº 13.194, de 2026)
+
+III - de partes, peças, componentes, conjuntos e subconjuntos – acabados e semiacabados – e pneumáticos, destinados aos veículos de que trata o inciso I; e (Redação dada pelo Decreto nº 13.194, de 2026)
+
+IV - de partes, peças, componentes, conjuntos e subconjuntos – acabados e semiacabados – e pneumáticos, destinados aos veículos de que trata o inciso II. (Incluído pelo Decreto nº 13.194, de 2026)
+
+§ 2º-A. A pessoa jurídica titular de projeto para a produção dos: (Incluído pelo Decreto nº 13.194, de 2026)
+
+I - veículos de que trata o inciso II do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos veículos de que trata o inciso I do § 2º até 1º de janeiro de 2028; e (Incluído pelo Decreto nº 13.194, de 2026)
+
+II - produtos de que trata o inciso IV do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos produtos de que trata o inciso III do § 2º até 1º de janeiro de 2028. (Incluído pelo Decreto nº 13.194, de 2026)
+
+~~§ 3º A pessoa jurídica habilitada ao regime de que trata o caput deverá:~~
+
+§ 3º A pessoa jurídica habilitada à fruição do benefício de que trata o caput deverá: (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~I - iniciar a produção de veículos até 1º de janeiro de 2028, no estabelecimento incentivado; e~~ (Revogado pelo Decreto nº 13.194, de 2026)
 
 II - assumir, nos termos do ato concessório do benefício, compromissos relativos:
 
@@ -7880,7 +8566,9 @@ e) à realização de investimentos em pesquisa, desenvolvimento e inovação te
 
 Art. 519. O cumprimento dos requisitos e condições de que trata o art. 518, § 3º, inciso II, será comprovado perante o Ministério do Desenvolvimento, Indústria, Comércio e Serviços. (Art. 309, § 5º, da Lei Complementar nº 214, de 16 de janeiro de 2025) (Produção de efeitos)
 
-Parágrafo único. O Ministério do Desenvolvimento, Indústria, Comércio e Serviços encaminhará à RFB, anualmente, os resultados das auditorias relativas ao cumprimento dos requisitos referidos no art. 518, § 4º.
+~~Parágrafo único. O Ministério do Desenvolvimento, Indústria, Comércio e Serviços encaminhará à RFB, anualmente, os resultados das auditorias relativas ao cumprimento dos requisitos referidos no art. 518, § 4º.~~
+
+Parágrafo único. O Ministério do Desenvolvimento, Indústria, Comércio e Serviços encaminhará à RFB, anualmente, os resultados das auditorias relativas ao cumprimento dos requisitos referidos no art. 518, § 3º, inciso II. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 Art. 520. O crédito presumido de que trata o art. 518 não poderá ser usufruído cumulativamente com quaisquer outros benefícios fiscais federais da CBS destinados à beneficiária desse crédito presumido. (Art. 310 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Produção de efeitos)
 
@@ -8040,7 +8728,7 @@ Parágrafo único. Sanada a irregularidade que deu origem à suspensão, a pesso
 
 Art. 526. O cancelamento da habilitação poderá ser aplicado na hipótese de descumprimento dos requisitos e das condições de que trata o art. 518, ainda que ocorrido após o período de apropriação do crédito presumido. (Art. 315 da Lei Complementar nº 214, de 16 de janeiro de 2025) (Produção de efeitos)
 
-§ 1º O cancelamento da habilitação implicará a devolução de parcela do crédito presumido apurado no período e os seus acréscimos legais, a qual corresponderá ao produto da multiplicação dos seguintes fatores:
+Parágrafo único. O cancelamento da habilitação implicará a devolução de parcela do crédito presumido apurado no período e os seus acréscimos legais, a qual corresponderá ao produto da multiplicação dos seguintes fatores:
 
 I - total do crédito presumido apurado no período fixado no ato concessório;
 
@@ -8052,7 +8740,7 @@ b) F2% - resultado da divisão do somatório dos volumes de produção realizado
 
 c) F3% - resultado da divisão do prazo de manutenção da produção no estabelecimento, inclusive após o encerramento do benefício, pelo prazo mínimo de produção fixado no ato concessório do benefício, incluído o período após o encerramento do benefício, de modo que F3% não poderá ser superior a 100,0% (cem por cento).
 
-Art. 527. A parcela do crédito presumido a devolver de que trata o art. 526, § 1º: (Art. 315, § 2º, da Lei Complementar nº 214, de 16 de janeiro de 2025): (Produção de efeitos)
+Art. 527. A parcela do crédito presumido a devolver de que trata o art. 526, parágrafo único: (Produção de efeitos)
 
 I - será apurada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços no encerramento do processo de cancelamento da habilitação, que deverá ser iniciado em até cinco anos, contados da ciência do descumprimento dos requisitos e das condições de que trata o art. 518;
 
@@ -8060,7 +8748,7 @@ II - sofrerá incidência de juros de mora na mesma forma calculada sobre os tri
 
 III - deverá ser recolhida até o último dia útil do mês seguinte ao cancelamento da habilitação.
 
-Parágrafo único. O direito de a administração tributária cobrar a devolução da parcela do crédito presumido de que trata o art. 526, § 1º, será de cinco anos, contados a partir do primeiro dia do mês seguinte àquele em que o recolhimento deveria ter sido efetuado, na forma do inciso III do caput. (Art. 315, § 3º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
+Parágrafo único. O direito de a administração tributária cobrar a devolução da parcela do crédito presumido de que trata o art. 526, parágrafo único, será de cinco anos, contados a partir do primeiro dia do mês seguinte àquele em que o recolhimento deveria ter sido efetuado, na forma do inciso III do caput. (Art. 315, § 3º, da Lei Complementar nº 214, de 16 de janeiro de 2025)
 
 ## TÍTULO XI — DA ZONA FRANCA DE MANAUS E DAS ÁREAS DE LIVRE COMÉRCIO
 
@@ -8076,11 +8764,19 @@ II - bens de uso e consumo pessoal de que tratam os art. 62 a art. 64, exceto se
 
 § 2º A suspensão de que trata o caput converte-se em isenção:
 
-I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na Zona Franca de Manaus, conforme projeto técnico-econômico aprovado no Conselho de Administração da Suframa, em até quarenta e oito meses, contados da data de emissão do documento fiscal de importação;
+~~I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na Zona Franca de Manaus, conforme projeto técnico-econômico aprovado no Conselho de Administração da Suframa, em até quarenta e oito meses, contados da data de emissão do documento fiscal de importação;~~
+
+I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na Zona Franca de Manaus, conforme projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa; ou (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 II - após a depreciação integral do bem ou a permanência por quarenta e oito meses no ativo imobilizado do estabelecimento adquirente, o que ocorrer primeiro.
 
-§ 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º, o importador deverá declarar a CBS suspensa com os acréscimos legais cabíveis, contados a partir da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais.
+~~§ 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º, o importador deverá declarar a CBS suspensa com os acréscimos legais cabíveis, contados a partir da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais.~~
+
+§ 3º O importador deverá declarar a CBS suspensa na importação, com os acréscimos legais cabíveis, contados da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais e aos bens de uso ou consumo pessoal, quando: (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+I - da remessa dos bens materiais para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º, inclusive nos casos de revenda, transferência, locação, comodato, doação, arrendamento ou outra forma de alienação ou de cessão; ou (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+II - ocorrer qualquer situação em que a suspensão de que trata o caput não seja convertida na isenção de que trata o § 2º ou na hipótese de utilização dos bens como uso ou consumo pessoal, antes da referida conversão. (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 § 4º No caso de remessa de bem material importado com a suspensão prevista no caput para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º, não se aplica o disposto no § 3º quando se tratar de saída física do bem para fins de:
 
@@ -8092,9 +8788,17 @@ III - limpeza;
 
 IV - recondicionamento;
 
-V - demonstração ou exposição em feitas e eventos; e
+~~V - demonstração ou exposição em feitas e eventos; e~~
 
-VI - industrialização por encomenda.
+V - demonstração ou exposição em feiras e eventos; (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+~~VI - industrialização por encomenda.~~
+
+VI - industrialização por encomenda; (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+VII - calibração, certificação, teste ou ensaio técnico em laboratório ou instituição credenciada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia – Inmetro ou por organismo de avaliação da conformidade reconhecido; e (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+VIII - treinamento de pessoal do importador no manuseio, operação ou manutenção do bem, quando realizado nas instalações do fabricante ou em centro de treinamento autorizado. (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 § 5º O disposto no § 4º aplica-se desde que o retorno do bem ocorra no prazo de até cento e oitenta dias, contado da data de emissão do documento fiscal.
 
@@ -8190,11 +8894,19 @@ II - bens de uso e consumo pessoal de que tratam os art. 62 a art. 64, exceto se
 
 § 2º A suspensão de que trata o caput converte-se em isenção:
 
-I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na respectiva área de livre comércio, conforme projeto técnico-econômico aprovado no Conselho de Administração da Suframa, em até quarenta e oito meses, contados da data de emissão do documento fiscal de importação;
+~~I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na respectiva área de livre comércio, conforme projeto técnico-econômico aprovado no Conselho de Administração da Suframa, em até quarenta e oito meses, contados da data de emissão do documento fiscal de importação;~~
+
+I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na respectiva Área de Livre Comércio, conforme projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa; ou (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 II - após a depreciação integral do bem ou a permanência por quarenta e oito meses no ativo imobilizado do estabelecimento adquirente, o que ocorrer primeiro.
 
-§ 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da área de livre comércio antes da conversão em isenção de que trata o § 2º, o importador deverá declarar a CBS suspensa com os acréscimos legais cabíveis, contados a partir da data da emissão do documento fiscal que acobertou a importação, na forma dos art. 27, § 2º, por meio de registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais.
+~~§ 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da área de livre comércio antes da conversão em isenção de que trata o § 2º, o importador deverá declarar a CBS suspensa com os acréscimos legais cabíveis, contados a partir da data da emissão do documento fiscal que acobertou a importação, na forma dos art. 27, § 2º, por meio de registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais.~~
+
+§ 3º O importador deverá declarar a CBS suspensa na importação, com os acréscimos legais cabíveis, contados da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais e aos bens de uso ou consumo pessoal, quando: (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+I - da remessa dos bens materiais para fora da Área de Livre Comércio antes da conversão em isenção de que trata o § 2º, inclusive nos casos de revenda, transferência, locação, comodato, doação, arrendamento ou outra forma de alienação ou de cessão; ou (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+II - ocorrer qualquer situação em que a suspensão de que trata o caput deste artigo não seja convertida na isenção de que trata o § 2º ou na hipótese de utilização dos bens como uso ou consumo pessoal, antes da referida conversão. (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 § 4º No caso de remessa de bem material importado com a suspensão prevista no caput para fora da área de livre comércio antes da conversão em isenção de que trata o § 2º, não se aplica o disposto no § 3º quando se tratar de saída física do bem para fins de:
 
@@ -8206,9 +8918,17 @@ III - limpeza;
 
 IV - recondicionamento;
 
-V - demonstração ou exposição em feiras e eventos; e
+~~V - demonstração ou exposição em feiras e eventos; e~~
 
-VI - industrialização por encomenda.
+V - demonstração ou exposição em feiras e eventos; (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+~~VI - industrialização por encomenda.~~
+
+VI - industrialização por encomenda; (Redação dada pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+VII - calibração, certificação, teste ou ensaio técnico em laboratório ou instituição credenciada pelo Inmetro ou por organismo de avaliação da conformidade reconhecido; e (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
+
+VIII - treinamento de pessoal do importador no manuseio, operação ou manutenção do bem, quando realizado nas instalações do fabricante ou em centro de treinamento autorizado. (Incluído pelo Decreto nº 13.194, de 2026) Produção de efeitos
 
 § 5º O disposto no § 4º aplica-se desde que o retorno do bem ocorra no prazo de até cento e oitenta dias, contado da data de emissão do documento fiscal.
 
@@ -9246,7 +9966,11 @@ Art. 606. Para fins do crédito presumido de que trata o art. 605, o estoque de 
 
 § 2º Todos os itens que compõem o estoque de abertura, conforme apurado no inventário, deverão estar respaldados por documentação fiscal idônea.
 
-§ 3º A documentação comprobatória deverá ser mantida sob guarda pelo prazo mínimo de cinco anos, contado da data de realização do inventário, nos termos da legislação vigente.
+~~§ 3º A documentação comprobatória deverá ser mantida sob guarda pelo prazo mínimo de cinco anos, contado da data de realização do inventário, nos termos da legislação vigente.~~
+
+§ 3º O contribuinte deverá manter memória de cálculo que demonstre, de forma individualizada por item do estoque de abertura, a apuração do crédito presumido, bem como a documentação comprobatória correspondente. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+§ 4º A memória de cálculo e a documentação correspondente de que trata o § 3º deverão ser mantidas pelo prazo mínimo de cinco anos, a contar do primeiro período de utilização do crédito presumido, nos termos da legislação vigente. (Incluído pelo Decreto nº 13.194, de 2026)
 
 Art. 607. O crédito presumido de que trata o art. 605 aplica-se exclusivamente aos bens novos adquiridos de pessoa jurídica domiciliada no País ou importados, destinados à revenda, à produção de bens para venda ou à prestação de serviços a terceiros.
 
@@ -9414,7 +10138,7 @@ Brasília, 29 de abril de 2026; 205º da Independência e 138º da República.
 
 LUIZ INÁCIO LULA DA SILVA Dario Carnevalli Durigan
 
-Este texto não substitui o publicado no DOU de 30.4.2026
+Este texto não substitui o publicado no DOU de 30.4.2026 e retificado no DOU de 2.12.2026
 
 ## ANEXO I — TAXAS ANUAIS DE DEPRECIAÇÃO (ART. 48, § 1º)
 
