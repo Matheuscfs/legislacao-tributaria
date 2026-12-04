@@ -362,6 +362,18 @@ a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:
 
 b) as antecipações de que trata a alínea “a” constarão como débitos na apuração; e
 
+II - na data do fornecimento:
+
+a) os valores definitivos dos tributos serão calculados da seguinte forma:
+
+\1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente; e
+
+\2. as alíquotas serão aquelas vigentes na data do fornecimento;
+
+b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e
+
+c) caso os valores das antecipações sejam superiores aos definitivos, será observado o disposto nos art. 38 e art. 491.
+
 § 5º-A. Para fins do disposto no inciso I, alínea “a”, item 1, do § 5º: (Incluído pelo Decreto nº 13.194, de 2026)
 
 I - deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º; e (Incluído pelo Decreto nº 13.194, de 2026)
@@ -381,18 +393,6 @@ III - o débito será lançado apenas no período de apuração em que ocorrerem
 § 5º-D. Caso um ou mais fornecimentos a que se refere o pagamento antecipado não ocorram dentro do prazo previsto no inciso I do § 5º-C, deverá ser emitido o documento fiscal relativo à parte do pagamento correspondente a esses fornecimentos, hipótese em que a antecipação de que trata o inciso I, alínea “a”, do § 5º, constará como débito no período de apuração do respectivo pagamento. (Incluído pelo Decreto nº 13.194, de 2026)
 
 § 5º-E. Fica autorizada a emissão do documento fiscal relativo ao pagamento antecipado antes da ocorrência do pagamento. (Incluído pelo Decreto nº 13.194, de 2026)
-
-II - na data do fornecimento:
-
-a) os valores definitivos dos tributos serão calculados da seguinte forma:
-
-\1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente; e
-
-\2. as alíquotas serão aquelas vigentes na data do fornecimento;
-
-b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e
-
-c) caso os valores das antecipações sejam superiores aos definitivos, será observado o disposto nos art. 38 e art. 491.
 
 § 6º Na hipótese do § 5º, caso não ocorra o fornecimento a que se refere o pagamento, inclusive em decorrência de distrato, será observado o disposto no art. 57.
 
@@ -5120,6 +5120,8 @@ Aliq IBS - alíquota do IBS aplicável às operações de que trata o caput, exp
 
 § 3º Na hipótese do art. 287, § 7º, o cedente dos direitos creditórios que seja contribuinte no regime regular poderá apropriar créditos da CBS com base nos valores dos tributos pagos pela securitizadora. (Incluído pelo Decreto nº 13.194, de 2026)
 
+§ 4º A taxa de DI futuro a ser utilizada nos termos do § 1º corresponderá ao preço de fechamento divulgado para o dia útil imediatamente anterior à liquidação antecipada do recebível por entidade administradora do mercado de bolsa em que esses contratos são negociados. (Incluído pelo Decreto nº 13.194, de 2026)
+
 ~~Art. 291. Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, quando ocorrer:~~
 
 Art. 291. Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, caso o contribuinte sujeito ao regime específico: (Redação dada pelo Decreto nº 13.194, de 2026)
@@ -5476,7 +5478,7 @@ V - parceiro de resgate - fornecedor que aceita pontos como forma total ou parci
 
 VI - participante - aquele cadastrado no programa de fidelização que recebe ou adquire pontos, podendo posteriormente resgatá-los em troca de bens ou serviços ou quaisquer outros benefícios de acordo com as regras específicas do programa; (Incluído pelo Decreto nº 13.194, de 2026)
 
-VII - pontos onerosos - pontos atribuídos mediante pagamento pelo participante ou por pessoa jurídica parceira, seja por meio da aquisição direta dos pontos ou indiretamente, por meio de assinaturas, tarifas, taxas ou outras contraprestações ou condições, inclusive para renovação ou reativação de pontos expirados; e
+VII - pontos onerosos - pontos atribuídos mediante pagamento pelo participante ou por pessoa jurídica parceira, seja por meio da aquisição direta dos pontos ou indiretamente, por meio de assinaturas, tarifas, taxas ou outras contraprestações ou condições, inclusive para renovação ou reativação de pontos expirados; e (Incluído pelo Decreto nº 13.194, de 2026)
 
 VIII - pontos não onerosos - pontos que são atribuídos como benefício gratuito, vinculado a promoções, bonificações, ou a uma transação principal, como a aquisição de um bem ou serviço. (Incluído pelo Decreto nº 13.194, de 2026)
 
@@ -8710,9 +8712,13 @@ II - devem ser utilizados somente a partir do mês subsequente à sua geração 
 
 III - não podem ser objeto de ressarcimento.
 
-§ 2º Consideram-se débitos próprios do estabelecimento habilitado e localizado na região incentivada os débitos da pessoa jurídica em relação a impostos e contribuições federais e seus acréscimos legais ocorridos no mês multiplicados pela fração correspondente à razão entre o valor total da venda dos veículos produzidos no estabelecimento habilitado e o valor total da venda de veículos de todos os estabelecimentos da pessoa jurídica nos três meses anteriores ao fato gerador dos impostos ou das contribuições federais.
+~~§ 2º Consideram-se débitos próprios do estabelecimento habilitado e localizado na região incentivada os débitos da pessoa jurídica em relação a impostos e contribuições federais e seus acréscimos legais ocorridos no mês multiplicados pela fração correspondente à razão entre o valor total da venda dos veículos produzidos no estabelecimento habilitado e o valor total da venda de veículos de todos os estabelecimentos da pessoa jurídica nos três meses anteriores ao fato gerador dos impostos ou das contribuições federais.~~
 
-§ 3º O valor total da venda de veículos referido no § 2º corresponde ao total das notas fiscais eletrônicas emitidas na venda de veículos, excluídas as vendas canceladas, as vendas devolvidas, os impostos e as contribuições incidentes sobre a operação de venda e os descontos incondicionais concedidos.
+§ 2º Consideram-se débitos próprios do estabelecimento habilitado e localizado na região incentivada os débitos da pessoa jurídica em relação a impostos e contribuições federais e seus acréscimos legais ocorridos no mês, multiplicados pela fração correspondente à razão entre o valor total da venda dos produtos incentivados fabricados no estabelecimento habilitado e o valor total da venda dos produtos fabricados por todos os estabelecimentos da pessoa jurídica nos três meses anteriores ao fato gerador dos impostos ou das contribuições federais. (Redação dada pelo Decreto nº 13.194, de 2026)
+
+~~§ 3º O valor total da venda de veículos referido no § 2º corresponde ao total das notas fiscais eletrônicas emitidas na venda de veículos, excluídas as vendas canceladas, as vendas devolvidas, os impostos e as contribuições incidentes sobre a operação de venda e os descontos incondicionais concedidos.~~
+
+§ 3º O valor total da venda dos produtos referido no § 2º corresponde ao total das notas fiscais eletrônicas emitidas na venda de veículos e de suas partes, peças, componentes, conjuntos e subconjuntos – acabados e semiacabados – e pneumáticos, excluídas as vendas canceladas, as vendas devolvidas, os impostos e as contribuições incidentes sobre a operação de venda e os descontos incondicionais concedidos. (Redação dada pelo Decreto nº 13.194, de 2026)
 
 #### Seção V — Do descumprimento das condições para fruição do crédito presumido
 
