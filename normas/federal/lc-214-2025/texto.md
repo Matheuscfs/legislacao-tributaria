@@ -10,6 +10,8 @@ Texto compilado
 
 (Vide Decreto nº 12.955, de 2026)
 
+(Vide Lei Complementar nº 242, de 2026) Vigência
+
 Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar:
