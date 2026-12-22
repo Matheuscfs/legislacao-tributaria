@@ -1,4 +1,4 @@
-# PROTOCOLO ICMS 133/26
+# PROTOCOLO ICMS 132/26
 
 > Altera o Protocolo ICMS nº 175, de 6 de dezembro de 2013, que dispõe sobre a substituição tributária nas operações com produtos alimentícios.
 
