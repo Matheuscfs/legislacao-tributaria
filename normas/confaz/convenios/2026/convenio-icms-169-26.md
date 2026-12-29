@@ -6,7 +6,7 @@ Fonte: <https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/convenio-icm
 
 CONVÊNIO ICMS Nº 169, DE 17 DE DEZEMBRO DE 2026
 
-Publicação no DOU de 18.12.2026, pelo Despacho 61/26.
+Publicação no DOU de 18.12.26, pelo Despacho 61/26.
 
 Dispõe sobre a adesão dos Estados de Amazonas e Roraima e altera o Convênio ICMS nº 44, de 6 de abril de 2026, que autoriza a instituição de transação administrativa nos termos que especifica.
 

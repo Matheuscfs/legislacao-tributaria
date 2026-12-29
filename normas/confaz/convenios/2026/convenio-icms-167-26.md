@@ -6,7 +6,7 @@ Fonte: <https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/convenio-icm
 
 CONVÊNIO ICMS N° 167, DE 17 DE DEZEMBRO DE 2026
 
-Publicação no DOU de 18.12.2026, pelo Despacho 61/26.
+Publicação no DOU de 18.12.26, pelo Despacho 61/26.
 
 Altera o Convênio ICMS nº 51, de 15 de setembro de 2000, que estabelece disciplina relacionada com as operações com veículos automotores novos efetuadas por meio de faturamento direto para o consumidor.
 
