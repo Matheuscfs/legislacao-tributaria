@@ -160,24 +160,24 @@ cest,ncm,item,descricao,revogado
 03.001.00,2201.10.00,1.0,REVOGADO,true
 03.002.00,2201.10.00,2.0,REVOGADO,true
 03.002.00,2201.10.00,2.0,REVOGADO,true
-03.003.00,2201.10.00 2201.90.00,3.0,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",false
-03.003.00,2201.10.00 2201.90.00,3.0,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",false
-03.003.01,2201.10.00 2201.90.00,3.1,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",false
-03.003.01,2201.10.00 2201.90.00,28,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",false
+03.003.00,2201.10.002201.90.00,3.0,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",false
+03.003.00,2201.10.002201.90.00,3.0,"Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",false
+03.003.01,2201.10.002201.90.00,3.1,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",false
+03.003.01,2201.10.002201.90.00,28,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",false
 03.004.00,2201.10.00,4.0,REVOGADO,true
 03.004.00,2201.10.00,4.0,REVOGADO,true
-03.005.00,2201.10.00 2201.90.00,5.0,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",false
-03.005.00,2201.10.00 2201.90.00,5.0,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",false
-03.005.01,2201.10.00 2201.90.00,5.1,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",false
-03.005.01,2201.10.00 2201.90.00,29,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",false
-03.005.02,2201.10.00 2201.90.00,5.2,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",false
-03.005.02,2201.10.00 2201.90.00,30,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",false
-03.005.03,2201.10.00 2201.90.00,5.3,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",false
-03.005.03,2201.10.00 2201.90.00,31,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",false
-03.005.04,2201.10.00 2201.90.00,5.4,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",false
-03.005.04,2201.10.00 2201.90.00,32,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",false
-03.005.05,2201.10.00 2201.90.00,5.5,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",false
-03.005.05,2201.10.00 2201.90.00,33,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",false
+03.005.00,2201.10.002201.90.00,5.0,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",false
+03.005.00,2201.10.002201.90.00,5.0,"Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",false
+03.005.01,2201.10.002201.90.00,5.1,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",false
+03.005.01,2201.10.002201.90.00,29,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",false
+03.005.02,2201.10.002201.90.00,5.2,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",false
+03.005.02,2201.10.002201.90.00,30,"Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",false
+03.005.03,2201.10.002201.90.00,5.3,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",false
+03.005.03,2201.10.002201.90.00,31,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",false
+03.005.04,2201.10.002201.90.00,5.4,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",false
+03.005.04,2201.10.002201.90.00,32,"Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",false
+03.005.05,2201.10.002201.90.00,5.5,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",false
+03.005.05,2201.10.002201.90.00,33,"Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",false
 03.006.00,2201,6.0,"Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00",false
 03.006.00,2201,6.0,"Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00",false
 03.006.00,2201.10.00,6,"Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas; exceto as classificadas no CEST 03.024.00 e 03.025.00",false
@@ -191,28 +191,28 @@ cest,ncm,item,descricao,revogado
 03.008.00,2202.99.00,8.0,"Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes",false
 03.010.00,2202,9.0,Refrigerante em garrafa com capacidade igual ou superior a 600ml,false
 03.010.00,2202.10.00 2202.99.00,10.0,Refrigerante em vidro descartável,false
-03.010.00,2202.10.00 2202.99.00,10.0,Refrigerante em vidro descartável,false
+03.010.00,2202.10.002202.99.00,10.0,Refrigerante em vidro descartável,false
 03.010.01,2202.10.00 2202.99.00,10.1,Refrigerante em embalagem pet,false
-03.010.01,2202.10.00 2202.99.00,34,Refrigerante em embalagem pet,false
+03.010.01,2202.10.002202.99.00,34,Refrigerante em embalagem pet,false
 03.010.02,2202.10.00 2202.99.00,10.2,Refrigerante em lata,false
-03.010.02,2202.10.00 2202.99.00,35,Refrigerante em lata,false
+03.010.02,2202.10.002202.99.00,35,Refrigerante em lata,false
 03.010.03,2202.10.00 2202.99.00,10.3,REVOGADO,true
-03.010.03,2202.10.00 2202.99.00,36,REVOGADO,true
+03.010.03,2202.10.002202.99.00,36,REVOGADO,true
 03.011.00,2202.10.00 2202.99.00,11.0,"Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01",false
 03.011.00,2202.10.00 2202.99.00,11.0,"Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01",false
 03.011.01,2202,11.1,Espumantes sem álcool,false
 03.012.00,2106.90.10,12.0,"Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01",false
 03.012.01,2106.90.10,12.1,Cápsula de refrigerante,false
-03.013.00,2106.90 2202.99.00,13.0,Bebidas energéticas em lata,false
-03.013.00,2106.90 2202.99.00,12.0,Bebidas energéticas em lata,false
+03.013.00,2106.902202.99.00,13.0,Bebidas energéticas em lata,false
+03.013.00,2106.902202.99.00,12.0,Bebidas energéticas em lata,false
 03.013.01,2106.90 2202.99.00,13.1,Bebidas energéticas em embalagem PET,false
 03.013.01,2106.90 2202.99.00,37,Bebidas energéticas em embalagem PET,false
 03.013.02,2106.90 2202.99.00,13.2,Bebidas energéticas em vidro,false
 03.013.02,2106.90 2202.99.00,38,Bebidas energéticas em vidro,false
 03.014.00,2106.90 2202.99.00,14.0,REVOGADO,true
 03.014.00,2106.90 2202.99.00,15.0,REVOGADO,true
-03.015.00,2106.90 2202.99.00,15.0,Bebidas hidroeletrolíticas,false
-03.015.00,2106.90 2202.99.00,16.0,Bebidas hidroeletrolíticas,false
+03.015.00,2106.902202.99.00,15.0,Bebidas hidroeletrolíticas,false
+03.015.00,2106.902202.99.00,16.0,Bebidas hidroeletrolíticas,false
 03.016.00,2106.90 2202.99.00,16.0,REVOGADO,true
 03.016.00,2106.90 2202.99.00,17.0,REVOGADO,true
 03.021.00,2203.00.00,21.0,Cerveja em garrafa de vidro retornável,false
@@ -408,7 +408,7 @@ cest,ncm,item,descricao,revogado
 10.078.00,8311,78.0,"Fios, varetas, tubos, chapas, eletrodos e artefatos semelhantes, de metais comuns ou de carbonetos metálicos, revestidos exterior ou interiormente de decapantes ou de fundentes, para soldagem (soldadura) ou depósito de metal ou de carbonetos metálicos fios e varetas de pós de metais comuns aglomerados, para metalização por projeção",false
 10.079.00,8481,79.0,"Torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes",false
 10.080.00,7009,80.0,"Espelhos de vidro, mesmo emoldurados, exceto os de uso automotivo",false
-11.001.00,2828.90.11 2828.90.19 3206.41.00 3402.50.00 3808.94.19,1.0,"Água sanitária, branqueador e outros alvejantes",false
+11.001.00,2828.90.11 2828.90.19 3206.41.003402.50.00 3808.94.19,1.0,"Água sanitária, branqueador e outros alvejantes",false
 11.002.00,3401.20.90 3808.94.19,2.0,"Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas",false
 11.003.00,3401.20.90 3808.94.19,3.0,"Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas",false
 11.004.00,3402.50.00,4.0,"Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes.",false
@@ -432,39 +432,24 @@ cest,ncm,item,descricao,revogado
 12.007.00,8544 7605 7614,7.0,"Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão, inclusive fios e cabos elétricos, para tensão não superior a 1000V, para uso na construção; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas, constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio, não isolados para uso elétricos; exceto os de uso automotivo",false
 12.008.00,8546,8.0,"Isoladores de qualquer matéria, para usos elétricos",false
 12.009.00,8547,9.0,"Peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente",false
-13.001.00,3003 3004,1.0,"Medicamentos de referência - positiva, exceto para uso veterinário",false
-13.001.01,3003 3004,1.1,"Medicamentos de referência - negativa, exceto para uso veterinário",false
-13.001.02,3003 3004,1.2,"Medicamentos de referência - neutra, exceto para uso veterinário",false
-13.002.00,3003 3004,2.0,"Medicamentos genérico - positiva, exceto para uso veterinário",false
-13.002.01,3003 3004,2.1,"Medicamentos genérico - negativa, exceto para uso veterinário",false
-13.002.02,3003 3004,2.2,"Medicamentos genérico - neutra, exceto para uso veterinário",false
-13.003.00,3003 3004,3.0,"Medicamentos similar - positiva, exceto para uso veterinário",false
-13.003.01,3003 3004,3.1,"Medicamentos similar - negativa, exceto para uso veterinário",false
-13.003.02,3003 3004,3.2,"Medicamentos similar - neutra, exceto para uso veterinário",false
-13.004.00,3003 3004,4.0,"Outros tipos de medicamentos - positiva, exceto para uso veterinário",false
-13.004.01,3003 3004,4.1,"Outros tipos de medicamentos - negativa, exceto para uso veterinário",false
-13.004.02,3003 3004,4.2,"Outros tipos de medicamentos - neutra, exceto para uso veterinário",false
-13.005.00,3006.60.00,5.0,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva.",false
-13.005.01,3006.60.00,5.1,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa.",false
-13.005.02,3006.60.00,5.2,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",false
-13.005.03,3006.60.00,5.3,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",false
-13.005.04,3006.60.00,5.4,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",false
-13.005.05,3006.60.00,5.5,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",false
-13.006.00,2936,6.0,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - neutra",false
-13.007.00,3006.30,7.0,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva,false
-13.007.01,3006.30,7.1,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa,false
-13.008.00,3002,8.0,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - positiva",false
-13.008.01,3002,8.1,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - negativa",false
-13.009.00,3002,9.0,"Vacinas e produtos semelhantes, exceto para uso veterinário - positiva;",false
-13.009.01,3002,9.1,"Vacinas e produtos semelhantes, exceto para uso veterinário - negativa;",false
-13.010.00,3005.10.10,10.0,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva",false
-13.010.01,3005.10.10,10.1,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa",false
-13.011.00,3005,11.0,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra",false
-13.012.00,4015.12.00 4015.19.00,12.0,Luvas cirúrgicas e luvas de procedimento - neutra,false
-13.013.00,4014.10.00,13.0,Preservativo – neutra,false
-13.014.00,9018.31,14.0,"Seringas, mesmo com agulhas - neutra",false
-13.015.00,9018.32.1,15.0,Agulhas para seringas - neutra,false
-13.016.00,3926.90.90 9018.90.99,16.0,Contraceptivos (dispositivos intrauterinos - DIU) - neutra,false
+13.001.00,3003 3004,1.0,"Medicamentos de referência, exceto para uso veterinário",false
+13.002.00,3003 3004,2.0,"Medicamentos genérico, exceto para uso veterinário",false
+13.003.00,3003 3004,3.0,"Medicamentos similar, exceto para uso veterinário",false
+13.004.00,3003 3004,4.0,"Outros tipos de medicamentos, exceto para uso veterinário",false
+13.005.00,3006.60.00,5.0,"Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",false
+13.005.02,3006.60.00,5.2,"Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",false
+13.005.04,3006.60.00,5.4,"Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas",false
+13.006.00,2936,6.0,"Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções",false
+13.007.00,3006.30,7.0,Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente,false
+13.008.00,3002,8.0,"Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário",false
+13.009.00,3002,9.0,"Vacinas e produtos semelhantes, exceto para uso veterinário",false
+13.010.00,3005.10.10,10.0,"Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas",false
+13.011.00,3005,11.0,"Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas",false
+13.012.00,4015.12.00 4015.19.00,12.0,Luvas cirúrgicas e luvas de procedimento,false
+13.013.00,4014.10.00,13.0,Preservativo,false
+13.014.00,9018.31,14.0,"Seringas, mesmo com agulhas",false
+13.015.00,9018.32.1,15.0,Agulhas para seringas,false
+13.016.00,3926.90.90 9018.90.99,16.0,Contraceptivos (dispositivos intrauterinos - DIU),false
 14.001.00,7013,1.0,Objetos de vidro para serviço de mesa ou de cozinha,false
 14.002.00,7013.37.00,2.0,"Outros copos, exceto de vitrocerâmica",false
 14.003.00,7013.42.90,3.0,"Objetos para serviço de mesa (exceto copos) ou de cozinha, exceto de vitrocerâmica",false
@@ -505,12 +490,12 @@ cest,ncm,item,descricao,revogado
 17.002.01,1806.31.10 1806.31.20,2.1,"Chocolates ou outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo superior a 1 kg e inferior ou igual a 2 kg",false
 17.002.02,1806.31.20,2.2,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg",false
 17.002.02,1806.31.20,2.2,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg",false
-17.002.03,1806.31.10 1806.31.20,2.3,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg",false
+17.002.03,1806.31.101806.31.20,2.3,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg",false
 17.002.03,1806.31.20,2.3,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg",false
 17.002.03,1806.31.20,2.3,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg",false
 17.003.00,1806.32.10,3.0,"Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
 17.003.00,1806.32.10,3,"Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
-17.003.01,1806.32.10 1806.32.20,3.1,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
+17.003.01,1806.32.101806.32.20,3.1,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
 17.003.01,1806.32.20,3.1,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
 17.003.01,1806.32.20,3.1,"Outras preparações alimentícias que contenham cacau, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg",false
 17.004.00,1806.90.00,4.0,"Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00",false
@@ -927,7 +912,7 @@ cest,ncm,item,descricao,revogado
 17.107.01,2101.1,107.1,"Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em cápsulas",false
 17.108.00,2101.20,108.0,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em embalagens de conteúdo inferior ou igual a 500 g, exceto as bebidas prontas à base de mate ou chá e os itens classificados no CEST 17.108.01",false
 17.108.01,2101.20,108.1,"Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em cápsulas",false
-17.109.00,1806.90.00 1901.90.90 2101.11.90 2101.12.00,109.0,"Preparações em pó para cappuccino e similares, em embalagens de conteúdo inferior ou igual a 500 g",false
+17.109.00,1806.90.001901.90.902101.11.902101.12.00,109.0,"Preparações em pó para cappuccino e similares, em embalagens de conteúdo inferior ou igual a 500 g",false
 17.110.00,2202.10.00,110.0,"Refrescos e outras bebidas prontas para beber, à base de chá e mate",false
 17.110.00,2202.10.00,19,Refrescos e outras bebidas prontas para beber à base de chá e mate,false
 17.111.00,2202.10.00,111.0,"Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00",false
@@ -1026,6 +1011,7 @@ cest,ncm,item,descricao,revogado
 20.041.00,4202.1,41.0,Malas e maletas de toucador,false
 20.042.00,4818.10.00,42.0,Papel higiênico - folha simples,false
 20.043.00,4818.10.00,43.0,"Papel higiênico - folha dupla, tripla e quádrupla",false
+20.043.00,4818.10.00,43.0,Papel higiênico - folha dupla e tripla,false
 20.044.00,4818.20.00,44.0,Lenços (incluídos os de maquilagem) e toalhas de mão,false
 20.045.00,4818.20.00,45.0,Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas,false
 20.046.00,4818.30.00,46.0,Toalhas e guardanapos de mesa,false
@@ -1268,7 +1254,7 @@ cest,ncm,item,descricao,revogado
 28.030.00,9616.20.00,30.0,Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador,false
 28.031.00,4202.1,31.0,Malas e maletas de toucador,false
 28.032.00,9615,32.0,"Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (“pinceguiches”), onduladores, bobs (rolos) e artefatos semelhantes para penteados, e suas partes",false
-28.033.00,3923.30.90 3924.10.00 3924.90.00 4014.90.90 7013,33.0,Mamadeiras,false
+28.033.00,3923.30.903924.10.00 3924.90.00 4014.90.90 7013,33.0,Mamadeiras,false
 28.034.00,4014.90.90,34.0,Chupetas e bicos para mamadeiras e para chupetas,false
 28.035.00,1211.90.90,35.0,"Outras plantas e partes, para perfumaria, medicina e semelhantes",false
 28.036.00,3926.20.00,36.0,"Vestuário e seus acessórios, de plásticos, inclusive luvas",false
